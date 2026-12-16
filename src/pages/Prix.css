@@ -1,0 +1,57 @@
+.prix-page {max-width: 1280px; margin: auto; padding: 24px 5% 72px; color: #0f3b2e;}
+.prix-page *, .prix-page *::before, .prix-page *::after {box-sizing: border-box;}
+.prix-retour {display: inline-flex; align-items: center; gap: 9px; border: 0; background: transparent; color: #0f3b2e; padding: 8px 0; margin-bottom: 18px; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600;}
+.prix-header {position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #0f3b2e; color: #fffaf3; padding: clamp(26px, 4vw, 52px); border-radius: 26px; margin-bottom: 26px;}
+.prix-header-contenu {position: relative; z-index: 1; min-width: 0;}
+.prix-header .prix-eyebrow {color: #edac91; letter-spacing: 3px; font-size: 11px; font-weight: 700; margin: 0 0 14px;}
+.prix-header h1 {font-family: 'Playfair Display', Georgia, serif; font-size: clamp(29px, 4.1vw, 53px); font-weight: 500; line-height: 1.12; color: inherit; margin: 0 0 15px; max-width: 690px;}
+.prix-header p {color: #e6e9df; font-size: 15px; line-height: 1.6; margin: 0;}
+.prix-header-icone {flex-shrink: 0; display: grid; place-items: center; width: 140px; height: 140px; border-radius: 50%; color: #edac91; border: 1px solid #ffffff30; background: #ffffff0b;}
+.prix-categories {display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 12px; margin-bottom: 26px;}
+.prix-categorie {display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 96px; padding: 16px 8px; border: 1px solid #e6dfd5; border-radius: 17px; background: #fff; color: #0f3b2e; font: inherit; font-size: 13px; font-weight: 600; line-height: 1.3; cursor: pointer; transition: background .2s, border-color .2s;}
+.prix-categorie.actif {background: #0f3b2e; border-color: #0f3b2e; color: #fff;}
+.prix-categorie:not(.actif):hover {background: #f5e9dd; border-color: #c8b08a;}
+.prix-grille {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 22px; align-items: stretch;}
+.prix-comparateur, .prix-resultat {min-width: 0; border: 1px solid #e6dfd5; border-radius: 23px; padding: clamp(22px,3vw,34px); margin: 0;}
+.prix-comparateur {background: #fff;}
+.prix-titre-etape {display: flex; align-items: center; gap: 10px; margin: 0 0 14px;}
+.prix-titre-etape > span {display: grid; place-items: center; flex-shrink: 0; width: 31px; height: 31px; border-radius: 50%; background: #f5e9dd; color: #95482e; font-size: 12px; font-weight: 700;}
+.prix-titre-etape h2, .prix-titre-etape label {margin: 0; font: inherit; font-size: 16px; font-weight: 650; color: #0f3b2e;}
+.prix-select {position: relative;}
+.prix-select select {appearance: none; -webkit-appearance: none; width: 100%; min-height: 54px; padding: 13px 38px 13px 14px; background: #faf7f2; border: 1px solid #ded8ce; border-radius: 12px; color: #0f3b2e; font: inherit; font-size: 14px; cursor: pointer; text-overflow: ellipsis;}
+.prix-select > svg {position: absolute; right: 14px; top: 50%; transform: translateY(-50%); pointer-events: none;}
+.prix-etape-montant {margin-top: 30px;}
+.prix-saisie {display: flex; align-items: center; gap: 12px; padding: 12px 17px; background: #faf7f2; border: 1px solid #ded8ce; border-radius: 15px;}
+.prix-saisie:focus-within {border-color: #0f3b2e; box-shadow: 0 0 0 2px #0f3b2e16;}
+.prix-saisie input {width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: #0f3b2e; font: inherit; font-size: 39px; font-weight: 600; appearance: textfield; -moz-appearance: textfield;}
+.prix-saisie input::-webkit-inner-spin-button, .prix-saisie input::-webkit-outer-spin-button {-webkit-appearance: none; margin: 0;}
+.prix-saisie input::placeholder {color: #a7aaa2;}
+.prix-saisie > span {font-weight: 700; color: #0f3b2e;}
+.prix-unite {color: #64695f; font-size: 13px; margin: 8px 0 0;}
+.prix-local {display: flex; gap: 7px; align-items: center; font-size: 12px; color: #64695f; margin-top: 28px;}
+.prix-resultat {background: #f2e9dd; overflow-wrap: anywhere;}
+.prix-resultat-haut {display: flex; justify-content: space-between; align-items: center; gap: 8px; color: #0f3b2e;}
+.prix-resultat-haut p {margin: 0; font-size: 13px; font-weight: 600;}
+.prix-chiffre {font-family: 'Playfair Display', Georgia, serif; font-size: clamp(36px,4.4vw,57px); font-weight: 500; line-height: 1.15; margin: 18px 0 8px; letter-spacing: -1px; color: #0f3b2e;}
+.prix-chiffre > span {font-family: inherit; font-size: .46em; letter-spacing: 0; white-space: nowrap;}
+.prix-type {font-size: 12px; color: #555f54; margin: 0;}
+.prix-jauge {position: relative; height: 10px; background: #dcd5c9; border-radius: 999px; margin: 28px 8px 0;}
+.prix-zone {position: absolute; height: 10px; border-radius: 999px; background: #67917a;}
+.prix-point {position: absolute; top: 50%; transform: translate(-50%,-50%); width: 19px; height: 19px; border: 3px solid #fff; border-radius: 50%; background: #0f3b2e; box-shadow: 0 0 0 1px #0f3b2e;}
+.prix-point.haut, .prix-point.bas {background: #b5623d; box-shadow: 0 0 0 1px #b5623d;}
+.prix-bornes {display: flex; justify-content: space-between; font-size: 11px; color: #64695f; margin: 10px 0 19px;}
+.prix-statut {display: flex; align-items: center; gap: 9px; padding: 13px; border-radius: 11px; background: #e1e9de; color: #0f3b2e; font-size: 14px; margin: 0 0 15px;}
+.prix-statut.haut, .prix-statut.bas {background: #f8e2d1; color: #8c431f;}
+.prix-statut svg, .prix-note svg {flex-shrink: 0;}
+.prix-conseil {font-size: 13px; color: #555f54; line-height: 1.6; margin: 0 0 20px;}
+.prix-details {border-top: 1px solid #dcd3c6; padding-top: 14px; font-size: 13px;}
+.prix-details summary {display: flex; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; font-weight: 600;}
+.prix-details summary::-webkit-details-marker {display: none;}
+.prix-details[open] summary svg {transform: rotate(180deg);}
+.prix-details p {font-size: 12px; color: #64695f;}
+.prix-sources {display: flex; flex-wrap: wrap; gap: 12px;}
+.prix-sources a {display: inline-flex; gap: 4px; align-items: center; color: #0f3b2e; text-decoration: underline;}
+.prix-note {display: flex; gap: 9px; align-items: flex-start; margin: 22px 0 0; color: #64695f; font-size: 12px; line-height: 1.6;}
+.prix-page button:focus-visible, .prix-page select:focus-visible, .prix-page summary:focus-visible {outline: 2px solid #b5623d; outline-offset: 3px;}
+@media (max-width: 850px) {.prix-categories {grid-template-columns: repeat(3,minmax(0,1fr));} .prix-grille {grid-template-columns: 1fr;} .prix-header-icone {width: 92px; height: 92px;} .prix-header-icone svg {width: 50px; height: 50px;}}
+@media (max-width: 480px) {.prix-header-icone {display: none;} .prix-header {padding: 25px 20px;} .prix-categories {gap: 8px;} .prix-categorie {font-size: 11px; min-height: 82px;} .prix-page {padding-left: 4%; padding-right: 4%;} .prix-grille {gap: 16px;}}

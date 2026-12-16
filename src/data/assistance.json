@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "categorie": "urgences",
+    "nom": "police",
+    "nom_traduit": true,
+    "description": "police_desc",
+    "telephone": "19",
+    "adresse": null,
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 2,
+    "categorie": "urgences",
+    "nom": "pompiers",
+    "nom_traduit": true,
+    "description": "pompiers_desc",
+    "telephone": "15",
+    "adresse": null,
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 3,
+    "categorie": "urgences",
+    "nom": "gendarmerie",
+    "nom_traduit": true,
+    "description": "gendarmerie_desc",
+    "telephone": "177",
+    "adresse": null,
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 4,
+    "categorie": "pharmacies",
+    "nom": "pharma_liste",
+    "nom_traduit": true,
+    "description": "pharma_desc",
+    "telephone": null,
+    "adresse": null,
+    "source": "https://www.telecontact.ma/pharmacie-de-garde-zone/tanger/tanger.html",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 5,
+    "categorie": "cliniques",
+    "nom": "Clinique Internationale de Tanger",
+    "nom_traduit": false,
+    "description": "cit_desc",
+    "telephone": "+212662511785",
+    "adresse": "Place du Maghreb Arabe, Tanger",
+    "source": "https://cit.cimsante.com/contact",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 6,
+    "categorie": "cliniques",
+    "nom": "Hôpital Mohammed V",
+    "nom_traduit": false,
+    "description": "hopital_desc",
+    "telephone": "+212539934422",
+    "adresse": "1 avenue Moulay Rachid, Tanger",
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 7,
+    "categorie": "cliniques",
+    "nom": "CHU de Tanger",
+    "nom_traduit": false,
+    "description": "chu_desc",
+    "telephone": "+212601419990",
+    "adresse": "Avenue de Tanger",
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 8,
+    "categorie": "depannage",
+    "nom": "Autoroutes du Maroc",
+    "nom_traduit": false,
+    "description": "adm_desc",
+    "telephone": "5050",
+    "adresse": null,
+    "source": "https://www.adm.co.ma/fr/notre-centre-dappel-5050",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 9,
+    "categorie": "depannage",
+    "nom": "remorquage",
+    "nom_traduit": true,
+    "description": "remorquage_desc",
+    "telephone": null,
+    "adresse": null,
+    "source": "https://www.telecontact.ma/liens/depannage-remorquage-d-auto/tanger.php",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 10,
+    "categorie": "garages",
+    "nom": "TAG AUTO",
+    "nom_traduit": false,
+    "description": "garage_desc",
+    "telephone": null,
+    "adresse": null,
+    "source": "https://www.tagauto.ma/",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 11,
+    "categorie": "consulats",
+    "nom": "france",
+    "nom_traduit": true,
+    "description": "consulat_desc",
+    "telephone": null,
+    "adresse": "2, Place de France, Tanger",
+    "source": "https://lannuaire.service-public.gouv.fr/ambassades/b0cd2888-d586-4590-884c-0ddc3025b70a",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 12,
+    "categorie": "consulats",
+    "nom": "espagne",
+    "nom_traduit": true,
+    "description": "consulat_desc",
+    "telephone": null,
+    "adresse": null,
+    "source": "https://www.exteriores.gob.es/Consulados/Tanger/es/Paginas/index.aspx",
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": 13,
+    "categorie": "consulats",
+    "nom": "pays_bas",
+    "nom_traduit": true,
+    "description": "assistance_desc",
+    "telephone": null,
+    "adresse": null,
+    "source": "https://www.netherlandsworldwide.nl/urgent-assistance",
+    "date_consultation": "2026-12-16"
+  }
+]

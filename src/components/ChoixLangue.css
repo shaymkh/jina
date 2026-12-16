@@ -1,0 +1,105 @@
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+.jina-langues { position: relative; z-index: 20; }
+.jina-langue-bouton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  background: #faf7f2;
+  color: #0f3b2e;
+  border: 1px solid #c8b08a;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+.jina-drapeau {
+  display: block;
+  width: 23px;
+  height: 23px;
+  flex: 0 0 23px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px #0f3b2e0d;
+}
+.jina-langue-liste {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  left: auto;
+  width: 205px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e5dfd5;
+  border-radius: 16px;
+  background: #faf7f2;
+  box-shadow: 0 10px 24px #0f3b2e20;
+}
+.jina-langue-liste button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #52635b;
+  cursor: pointer;
+  font-size: 15px;
+}
+.jina-langue-liste button:hover,
+.jina-langue-liste button.langue-active { background: #f5e9dd; color: #a7462b; }
+@media (max-width: 600px) {
+  .nav-brand { gap: 8px; }
+  .nav-brand .logo { width: 76px; }
+  .jina-langue-bouton { gap: 4px; padding: 8px; font-size: 12px; }
+  .jina-langue-bouton .jina-drapeau { width: 20px; height: 20px; flex-basis: 20px; }
+  .navbar:has(.nav-brand) { gap: 8px; }
+  .navbar:has(.nav-brand) .ville { padding: 8px; gap: 4px; }
+}
+@media (max-width: 360px) {
+  .navbar:has(.nav-brand) { flex-wrap: wrap; }
+}
+
+.nav-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+@media (max-width: 600px) { .nav-right { gap: 8px; } }
+@media (max-width: 360px) { .nav-right .ville { display: none; } }
+
+.jina-langue-liste button:focus-visible { outline-offset: -3px; }
+
+/* Drapeaux plus petits */
+
+.jina-langues .jina-drapeau {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+/* Bouton de langue */
+
+.jina-langue-bouton {
+  padding: 8px 10px;
+  gap: 7px;
+  font-size: 13px;
+  border-radius: 9px;
+}
+
+/* Menu déroulant */
+
+.jina-langue-liste {
+  width: 180px;
+  border-radius: 12px;
+}
+
+.jina-langue-liste button {
+  padding: 11px 14px;
+  gap: 10px;
+  font-size: 13px;
+}

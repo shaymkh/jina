@@ -1,0 +1,427 @@
+
+/* PAGE RESTAURANTS */
+
+.restaurants-page {
+  padding: 20px 6% 80px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+
+/* EN-TETE */
+
+.restaurants-header {
+  background: #f5e9dd;
+  padding: 45px 6%;
+  border-radius: 28px;
+  margin-bottom: 35px;
+}
+
+.restaurants-retour {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  background: transparent;
+  color: #0f3b2e;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 35px;
+  font-size: 13px;
+}
+
+.restaurants-eyebrow {
+  color: #b94f32;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.restaurants-header h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(42px, 6vw, 75px);
+  font-weight: 500;
+  color: #0f3b2e;
+  margin: 15px 0;
+}
+
+.restaurants-header h1 em {
+  color: #b94f32;
+}
+
+.restaurants-intro {
+  color: #64695f;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 560px;
+}
+
+
+/* BARRE DE RECHERCHE */
+
+.restaurants-filtres {
+  margin-bottom: 40px;
+}
+
+.restaurants-search {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border: 1px solid #e5dfd5;
+  border-radius: 50px;
+  padding: 18px 24px;
+  color: #0f3b2e;
+  max-width: 700px;
+}
+
+.restaurants-search input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  font-size: 15px;
+  color: #0f3b2e;
+}
+
+.restaurants-search:focus-within {
+  border-color: #d86a4a;
+}
+
+
+/* TYPES DE CUISINE */
+
+.restaurants-cuisines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.cuisine-button {
+  background: white;
+  color: #0f3b2e;
+  border: 1px solid #e5dfd5;
+  border-radius: 30px;
+  padding: 12px 22px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 13px;
+}
+
+.cuisine-button:hover {
+  background: #f5e9dd;
+}
+
+.cuisine-button.active {
+  background: #0f3b2e;
+  color: white;
+  border-color: #0f3b2e;
+}
+
+
+/* FILTRE BUDGET */
+
+.restaurants-budget {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #0f3b2e;
+  font-size: 14px;
+}
+
+.restaurants-budget select {
+  border: 1px solid #e5dfd5;
+  border-radius: 25px;
+  padding: 12px 18px;
+  background: white;
+  color: #0f3b2e;
+  cursor: pointer;
+}
+
+
+/* RESULTATS */
+
+.restaurants-resultats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.restaurants-resultats h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.restaurants-resultats span {
+  color: #77766f;
+  font-size: 13px;
+}
+
+
+/* GRILLE */
+
+.restaurants-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+
+/* CARTE RESTAURANT */
+
+.restaurant-card {
+  background: white;
+  border: 1px solid #eae2d7;
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px #0f3b2e12;
+}
+
+
+/* PHOTOGRAPHIE */
+
+.restaurant-photo {
+  height: 230px;
+  position: relative;
+  background: #f5e9dd;
+}
+
+.restaurant-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.restaurant-placeholder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: #0f3b2e;
+}
+
+.restaurant-placeholder span {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+}
+
+.restaurant-prix {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: white;
+  color: #0f3b2e;
+  padding: 9px 15px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* INFORMATIONS */
+
+.restaurant-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.restaurant-content h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 27px;
+  font-weight: 500;
+  color: #0f3b2e;
+  margin: 0 0 9px;
+}
+
+.restaurant-cuisine {
+  color: #b94f32;
+  font-size: 13px;
+  margin: 0 0 22px;
+}
+
+.restaurant-infos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-top: 1px solid #eee8df;
+  padding: 20px 0 25px;
+}
+
+.restaurant-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+  color: #64695f;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.restaurant-info svg {
+  color: #0f3b2e;
+  flex-shrink: 0;
+}
+
+.restaurant-info a {
+  text-decoration: none;
+  color: #64695f;
+}
+
+.restaurant-info a:hover {
+  color: #b94f32;
+}
+
+
+/* BOUTON MENU */
+
+.restaurant-menu-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #0f3b2e;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: auto;
+  transition: background 0.2s;
+}
+
+.restaurant-menu-button:hover {
+  background: #b94f32;
+}
+
+.restaurant-menu-button.indisponible {
+  background: #e5dfd5;
+  color: #77766f;
+  cursor: not-allowed;
+}
+
+
+/* SITE OFFICIEL */
+
+.restaurant-website {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 18px;
+  color: #0f3b2e;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.restaurant-website:hover {
+  color: #b94f32;
+}
+
+.restaurant-note {
+  color: #77766f;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+
+/* AUCUN RESULTAT */
+
+.restaurants-empty {
+  padding: 60px 20px;
+  text-align: center;
+  color: #0f3b2e;
+}
+
+.restaurants-empty p {
+  color: #77766f;
+}
+
+.restaurants-empty button {
+  background: #0f3b2e;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+
+/* TABLETTES */
+
+@media (max-width: 1050px) {
+
+  .restaurants-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* TELEPHONES */
+
+@media (max-width: 650px) {
+
+  .restaurants-page {
+    padding: 15px 5% 50px;
+  }
+
+  .restaurants-header {
+    padding: 30px 22px;
+    border-radius: 22px;
+  }
+
+  .restaurants-header h1 {
+    font-size: 43px;
+  }
+
+  .restaurants-intro {
+    font-size: 14px;
+  }
+
+  .restaurants-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .restaurant-photo {
+    height: 210px;
+  }
+
+  .restaurant-content {
+    padding: 20px;
+  }
+
+  .cuisine-button {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  .restaurants-resultats h2 {
+    font-size: 26px;
+  }
+
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "taxi-ville",
+    "categorie": "taxi",
+    "nom": {
+      "fr": "Petit taxi : course courte de jour",
+      "es": "Taxi urbano: trayecto corto de día",
+      "nl": "Kleine taxi: korte rit overdag",
+      "de": "Kleines Taxi: kurze Tagesfahrt",
+      "en": "Petit taxi: short daytime ride"
+    },
+    "min": 10,
+    "max": 30,
+    "unite": "trajet",
+    "type_reference": "indicatif",
+    "sources": [
+      {
+        "nom": "Wakha",
+        "url": "https://www.wakhatrip.com/fr/tangier/getting-around/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "taxi-aero-jour",
+    "categorie": "taxi",
+    "nom": {
+      "fr": "Aéroport → Tanger ville (05h30–22h30)",
+      "es": "Aeropuerto → ciudad (05:30–22:30)",
+      "nl": "Luchthaven → stad (05:30–22:30)",
+      "de": "Flughafen → Stadt (05:30–22:30)",
+      "en": "Airport → city (05:30–22:30)"
+    },
+    "min": 100,
+    "max": 100,
+    "unite": "trajet",
+    "type_reference": "officiel",
+    "sources": [
+      {
+        "nom": "ONDA",
+        "url": "https://www.onda.ma/en/Our-Airports/Tanger-Ibn-Battouta-Airport/Services/Taxi"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "taxi-aero-nuit",
+    "categorie": "taxi",
+    "nom": {
+      "fr": "Aéroport → Tanger ville (22h30–05h30)",
+      "es": "Aeropuerto → ciudad (22:30–05:30)",
+      "nl": "Luchthaven → stad (22:30–05:30)",
+      "de": "Flughafen → Stadt (22:30–05:30)",
+      "en": "Airport → city (22:30–05:30)"
+    },
+    "min": 150,
+    "max": 150,
+    "unite": "trajet",
+    "type_reference": "officiel",
+    "sources": [
+      {
+        "nom": "ONDA",
+        "url": "https://www.onda.ma/en/Our-Airports/Tanger-Ibn-Battouta-Airport/Services/Taxi"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "pizza",
+    "categorie": "restaurant",
+    "nom": {
+      "fr": "Pizza classique : exemples La Vue",
+      "es": "Pizza clásica: ejemplos de La Vue",
+      "nl": "Klassieke pizza: voorbeelden La Vue",
+      "de": "Klassische Pizza: Beispiele La Vue",
+      "en": "Classic pizza: La Vue examples"
+    },
+    "min": 75,
+    "max": 95,
+    "unite": "article",
+    "type_reference": "observe",
+    "sources": [
+      {
+        "nom": "La Vue",
+        "url": "https://menu.lavuetanger.com/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "cappuccino",
+    "categorie": "restaurant",
+    "nom": {
+      "fr": "Cappuccino chez La Vue",
+      "es": "Capuchino en La Vue",
+      "nl": "Cappuccino bij La Vue",
+      "de": "Cappuccino bei La Vue",
+      "en": "Cappuccino at La Vue"
+    },
+    "min": 30,
+    "max": 30,
+    "unite": "article",
+    "type_reference": "observe",
+    "sources": [
+      {
+        "nom": "La Vue",
+        "url": "https://menu.lavuetanger.com/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "auto",
+    "categorie": "location",
+    "nom": {
+      "fr": "Dacia Sandero / Logan manuelle (exemples)",
+      "es": "Dacia Sandero / Logan manual (ejemplos)",
+      "nl": "Dacia Sandero / Logan handgeschakeld (voorbeelden)",
+      "de": "Dacia Sandero / Logan manuell (Beispiele)",
+      "en": "Manual Dacia Sandero / Logan (examples)"
+    },
+    "min": 250,
+    "max": 300,
+    "unite": "jour",
+    "type_reference": "observe",
+    "sources": [
+      {
+        "nom": "Drive Location",
+        "url": "https://www.drivelocation.ma/agences/tanger"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "logan-ete",
+    "categorie": "location",
+    "nom": {
+      "fr": "Dacia Logan en juillet-août chez Proxeed",
+      "es": "Dacia Logan en julio-agosto en Proxeed",
+      "nl": "Dacia Logan in juli-augustus bij Proxeed",
+      "de": "Dacia Logan im Juli-August bei Proxeed",
+      "en": "Dacia Logan in July-August at Proxeed"
+    },
+    "min": 350,
+    "max": 350,
+    "unite": "jour",
+    "type_reference": "observe",
+    "sources": [
+      {
+        "nom": "Proxeed Car",
+        "url": "https://proxeedcar.com/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "brushing",
+    "categorie": "coiffure",
+    "nom": {
+      "fr": "Brushing classique (exemples)",
+      "es": "Secado clásico (ejemplos)",
+      "nl": "Föhnen (voorbeelden)",
+      "de": "Föhnen (Beispiele)",
+      "en": "Standard blow-dry (examples)"
+    },
+    "min": 40,
+    "max": 80,
+    "unite": "article",
+    "type_reference": "observe",
+    "sources": [
+      {
+        "nom": "Maison Yacouta",
+        "url": "https://maisonyacouta.com/salon/"
+      },
+      {
+        "nom": "MZ Salon",
+        "url": "https://mzsalonfamily.ma/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "hammam",
+    "categorie": "hammam",
+    "nom": {
+      "fr": "Hammam public : entrée seule",
+      "es": "Hammam público: solo entrada",
+      "nl": "Openbare hammam: alleen toegang",
+      "de": "Öffentliches Hammam: nur Eintritt",
+      "en": "Public hammam: entry only"
+    },
+    "min": 10,
+    "max": 20,
+    "unite": "personne",
+    "type_reference": "indicatif",
+    "sources": [
+      {
+        "nom": "Wakha",
+        "url": "https://wakhatrip.com/fr/tangier/hammam/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "spa",
+    "categorie": "hammam",
+    "nom": {
+      "fr": "Hammam en institut (prestations de base, exemples)",
+      "es": "Hammam en spa (servicios básicos, ejemplos)",
+      "nl": "Hammam in spa (basisbehandelingen, voorbeelden)",
+      "de": "Hammam im Spa (Basisangebote, Beispiele)",
+      "en": "Spa hammam (basic treatment examples)"
+    },
+    "min": 150,
+    "max": 250,
+    "unite": "personne",
+    "type_reference": "observe",
+    "sources": [
+      {
+        "nom": "Bogos Land",
+        "url": "https://bogosland.com/"
+      },
+      {
+        "nom": "Mouna Spa",
+        "url": "https://mounaspa.com/"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "grottes-ma",
+    "categorie": "activites",
+    "nom": {
+      "fr": "Grottes d’Hercule : adulte marocain ou résident",
+      "es": "Grutas de Hércules: adulto marroquí o residente",
+      "nl": "Herculesgrotten: Marokkaanse of ingezeten volwassene",
+      "de": "Herkulesgrotten: marokkanischer oder ansässiger Erwachsener",
+      "en": "Hercules caves: Moroccan or resident adult"
+    },
+    "min": 30,
+    "max": 30,
+    "unite": "personne",
+    "type_reference": "officiel",
+    "sources": [
+      {
+        "nom": "Ministère de la Culture",
+        "url": "https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "grottes-et",
+    "categorie": "activites",
+    "nom": {
+      "fr": "Grottes d’Hercule : adulte étranger non-résident",
+      "es": "Grutas de Hércules: adulto extranjero no residente",
+      "nl": "Herculesgrotten: niet-ingezeten buitenlandse volwassene",
+      "de": "Herkulesgrotten: ausländischer Erwachsener ohne Wohnsitz",
+      "en": "Hercules caves: non-resident foreign adult"
+    },
+    "min": 80,
+    "max": 80,
+    "unite": "personne",
+    "type_reference": "officiel",
+    "sources": [
+      {
+        "nom": "Ministère de la Culture",
+        "url": "https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule"
+      }
+    ],
+    "date_consultation": "2026-12-16"
+  }
+]
