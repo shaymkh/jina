@@ -30,7 +30,7 @@ L'objectif est de centraliser des informations locales utiles, de faciliter l'ac
 
 Au-delà d'un guide touristique classique, JINA souhaite accompagner les utilisateurs avant et pendant leur séjour, grâce à une base de données locale, des informations multilingues et des services pratiques.
 
-Le projet privilégie d'abord la qualité et la fiabilité des informations à Tanger, avant une éventuelle expansion géographique.
+Le projet privilégie d'abord la qualité et la fiabilité des informations à Tanger, et visant une éventuelle expansion géographique.
 
 ## Technologies utilisées
 
@@ -110,7 +110,7 @@ jina/
 | Crème | `#F5E9DD` |
 | Sable | `#C8B08A` |
 
-L'identité de JINA associe une interface moderne et épurée à une inspiration marocaine, autour du slogan *Feels like home.*
+L'identité de JINA associe une interface moderne et épurée à une inspiration marocaine.
 
 ## État du projet et fiabilité des données
 
@@ -128,4 +128,4 @@ Les photographies, menus et autres contenus de tiers restent soumis aux droits d
 
 ---
 
-**JINA — Feels like home.**
+**JINA 
