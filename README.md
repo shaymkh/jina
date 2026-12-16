@@ -1,4 +1,4 @@
-# JINA — Feels like home.
+# JINA 
 
 **Travel · Explore · Live**
 
