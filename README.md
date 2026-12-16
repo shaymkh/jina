@@ -1,231 +1,131 @@
-[![CI](https://github.com/shaymkh/bulletjournal/actions/workflows/ci.yml/badge.svg)](https://github.com/shaymkh/bulletjournal/actions/workflows/ci.yml)
+# JINA — Feels like home.
 
-# bujo — Bullet Journal en Python
+**Travel · Explore · Live**
 
-Bibliotheque Python qui modelise un Bullet Journal : taches, evenements
-et notes, organises en logs quotidiens, mensuels et futurs avec le systeme
-de symboles du *rapid logging*.
+JINA est un projet de plateforme TravelTech qui facilite la découverte du Maroc et la vie quotidienne pendant un séjour. Développée initialement pour Tanger, elle s'adresse notamment aux Marocains résidant à l'étranger (MRE), aux touristes et aux habitants.
 
-Le journal permet de gerer les signifiants, les migrations de taches,
-les collections, l'index, la recherche d'entrees, la sauvegarde JSON,
-l'export Markdown et la journalisation.
+L'objectif est de centraliser des informations locales utiles, de faciliter l'accès aux services et de permettre aux voyageurs de prendre des décisions mieux informées.
 
-## Installation
+## Fonctionnalités
 
-```bash
-git clone https://github.com/shaymkh/bulletjournal.git
-cd bulletjournal
-conda create -n bujo python=3.12
-conda activate bujo
-pip install -r requirements.txt
-```
+### Disponibles dans le prototype
 
-## Utilisation
+| Module | Description |
+| --- | --- |
+| JINA Menu | Annuaire de restaurants, photographies, menus, coordonnées et filtres par type de cuisine. |
+| JINA Assist | Accès aux numéros d'urgence et aux ressources concernant les pharmacies de garde, les cliniques, les garages, le dépannage automobile et les consulats. |
+| JINA Prix | Comparaison d'un prix proposé avec des tarifs de référence locaux : taxis, restauration, location automobile, coiffure, hammams et activités. |
+| Interface multilingue | Français, anglais, néerlandais, espagnol et allemand, avec mémorisation de la langue choisie. |
 
-### Creation du journal et des entrees
+### Fonctionnalités prévues
 
-```python
-from datetime import date
-from bujo.affichage import formater_log_quotidien, formater_log_mensuel
-from bujo.journal.journal import Journal
-from bujo.journalisation import configurer_journalisation
-from bujo.modeles.tache import Tache
-from bujo.modeles.evenement import Evenement
-from bujo.modeles.note import Note
-from bujo.modeles.signifiant import Signifiant
+- **JINA Drive** : découverte des agences de location automobile et mise en relation avec les professionnels locaux.
+- **JINA Property** : découverte des programmes immobiliers et des promoteurs.
+- **JINA Explore** : activités, plages, shopping, événements et nouveautés locales.
+- **JINA AI** : assistant de voyage intelligent, alimenté par des informations locales.
+- Géolocalisation, favoris et itinéraires personnalisés.
+- Développement d'un réseau de partenaires et extension progressive à d'autres villes.
 
-configurer_journalisation("logs")
-journal = Journal(nom="Mon Bullet Journal")
-jour = date(2026, 12, 3)
+## Vision du projet
 
-tache = Tache("Acheter du pain", date_log=jour)
-tache.signifiant = Signifiant.PRIORITE
-journal.ajouter(tache)
-journal.ajouter(Evenement("Reunion", jour, date_log=jour))
-journal.ajouter(Note("Penser au projet", date_log=jour))
-```
+Au-delà d'un guide touristique classique, JINA souhaite accompagner les utilisateurs avant et pendant leur séjour, grâce à une base de données locale, des informations multilingues et des services pratiques.
 
-### Logs quotidiens et mensuels
+Le projet privilégie d'abord la qualité et la fiabilité des informations à Tanger, avant une éventuelle expansion géographique.
 
-```python
-log_jour = journal.log_quotidien(jour)
-print(formater_log_quotidien(log_jour))
+## Technologies utilisées
 
-log_mois = journal.log_mensuel(2026, 12)
-print(formater_log_mensuel(log_mois))
-```
+- React et JavaScript (JSX)
+- Vite
+- CSS
+- Lucide React pour les icônes
+- JSON pour les données locales et les traductions
+- localStorage pour la préférence linguistique
+- Git et GitHub pour le suivi des versions
 
-### Gestion des taches
+## Installation et lancement
 
-```python
-a_faire = Tache("Envoyer le TP", date_log=jour)
-journal.ajouter(a_faire)
-journal.terminer_tache(a_faire.identifiant)
+### Prérequis
 
-annulee = Tache("Reserver le train", date_log=jour)
-journal.ajouter(annulee)
-annulee.abandonner()
-```
-
-### Migration des taches
-
-Les taches a faire peuvent etre reportees vers un autre jour ou vers
-le mois suivant.
-
-```python
-journal.migrer_jour(date(2026, 12, 3), date(2026, 12, 4))
-print(formater_log_quotidien(journal.log_quotidien(date(2026, 12, 4))))
-
-journal.migrer_mois(2026, 12)
-```
-
-### Future Log
-
-Le Future Log permet de planifier des taches pour les mois suivants.
-Les taches planifiees sont ensuite transferees dans les logs du mois choisi.
-
-```python
-tache = Tache("Preparer un examen", date_log=date(2026, 12, 15))
-journal.ajouter(tache)
-journal.planifier_tache(tache.identifiant, date(2027, 1, 10))
-
-print(journal.log_futur.entrees_du_mois(2027, 1))
-journal.migrer_futur(2027, 1)
-```
-
-### Collections et index
-
-Une collection permet de regrouper des entrees autour d'un theme.
-L'index liste les logs et les collections du journal.
-
-```python
-collection = journal.creer_collection("Lectures")
-collection.ajouter(Note("Lire un livre"))
-
-print(journal.collection("Lectures").entrees)
-print(journal.index())
-```
-
-### Recherche des entrees
-
-La recherche permet de filtrer les entrees par type, signifiant,
-periode ou mot-cle. Les criteres peuvent etre combines.
-Elle prend aussi en compte le Future Log et les collections.
-
-```python
-journal.rechercher(type_entree=Tache)
-journal.rechercher(signifiant=Signifiant.PRIORITE)
-journal.rechercher(debut=date(2026, 12, 1), fin=date(2026, 12, 31))
-journal.rechercher(mot_cle="examen")
-journal.rechercher(type_entree=Tache, signifiant=Signifiant.PRIORITE)
-```
-
-### Sauvegarde et chargement JSON
-
-Le journal peut etre sauvegarde dans un fichier JSON.
-Les entrees, les signifiants, le Future Log et les collections sont conserves.
-
-```python
-from bujo.journal.journal import charger_journal
-
-journal.sauvegarder("journal.json")
-journal = charger_journal("journal.json")
-```
-
-Si le fichier est invalide ou inexistant, une exception `FichierInvalide`
-est levee.
-
-```python
-from bujo.exceptions import FichierInvalide
-
-try:
-    journal = charger_journal("journal.json")
-except FichierInvalide as erreur:
-    print(erreur)
-```
-
-### Export Markdown
-
-Un log peut etre exporte sous forme de texte Markdown ou dans un fichier.
-
-```python
-from bujo.export import exporter_log_markdown, ecrire_markdown
-
-log = journal.log_mensuel(2026, 12)
-print(exporter_log_markdown(log))
-ecrire_markdown(log, "decembre_2026.md")
-```
-
-## Programme de demonstration
+- Node.js (version compatible avec le Vite utilisé dans le projet)
+- npm
+- Git
 
 ```bash
-python exemple.py
+git clone https://github.com/shaymkh/jina.git
+cd jina
+npm install
+npm run dev
 ```
 
-Le programme d'exemple utilise les fonctionnalites du journal et genere :
+Ouvrir ensuite l'adresse indiquée dans le terminal, généralement `http://localhost:5173`.
 
-- `exemples/journal.json` : la sauvegarde du journal.
-- `exemples/decembre_2026.md` : l'export Markdown.
-- `exemples/logs/debug.log` : les messages de journalisation.
-- `exemples/logs/erreurs.log` : les messages d'erreur.
+Si le dépôt est privé, un accès GitHub autorisé est nécessaire pour le cloner.
 
-## Tests et qualite du code
+Pour générer une version de production :
 
 ```bash
-pytest
-flake8 bujo tests
-pytest --cov=bujo --cov-report=term-missing --cov-fail-under=90
+npm run build
 ```
 
-La CI GitHub Actions verifie automatiquement les tests, le respect de
-la norme PEP 8, les docstrings et la couverture du code.
-Le seuil de couverture configure dans la CI est de 90 %.
+## Organisation du projet
 
-## Documentation
-
-- [Conception du Bullet Journal](docs/conception.md)
-
-La documentation HTML est generee avec Sphinx a partir des docstrings.
-
-```bash
-sphinx-build -b html docs/sphinx docs/sphinx/_build
-```
-
-La documentation generee est disponible dans `docs/sphinx/_build/index.html`.
-
-## Organisation du depot
+Principaux fichiers et dossiers du prototype :
 
 ```text
-bulletjournal/
-├── bujo/
-│   ├── modeles/
-│   ├── journal/
-│   ├── affichage.py
-│   ├── exceptions.py
-│   ├── export.py
-│   └── journalisation.py
-├── tests/
-├── docs/
-│   ├── conception.md
-│   └── sphinx/
-├── exemples/
-│   ├── logs/
-│   ├── journal.json
-│   └── decembre_2026.md
-├── .github/workflows/ci.yml
-├── exemple.py
-├── requirements.txt
-├── pytest.ini
-├── .flake8
-├── README.md
-└── LICENSE
+jina/
+├── public/
+│   ├── images/
+│   ├── menus/
+│   └── logo-jina.png
+├── src/
+│   ├── components/
+│   │   ├── ChoixLangue.jsx
+│   │   └── Carrousel.jsx
+│   ├── data/
+│   │   ├── restaurants.json
+│   │   ├── langues.json
+│   │   ├── assistance.json
+│   │   ├── assist-langues.json
+│   │   ├── prix.json
+│   │   └── prix-langues.json
+│   ├── pages/
+│   │   ├── Restaurants.jsx
+│   │   ├── Restaurants.css
+│   │   ├── Assistance.jsx
+│   │   ├── Assistance.css
+│   │   ├── Prix.jsx
+│   │   └── Prix.css
+│   ├── App.jsx
+│   └── App.css
+├── package.json
+└── README.md
 ```
 
-## Auteurs
+## Identité visuelle
 
-- Shayma Mokhtari
-- Renoua Fassi Fehri
+| Couleur | Code |
+| --- | --- |
+| Vert forêt | `#0F3B2E` |
+| Terracotta | `#D86A4A` |
+| Crème | `#F5E9DD` |
+| Sable | `#C8B08A` |
 
-## Licence
+L'identité de JINA associe une interface moderne et épurée à une inspiration marocaine, autour du slogan *Feels like home.*
 
-MIT
+## État du projet et fiabilité des données
+
+JINA est actuellement en phase de prototypage. Les données sont principalement stockées dans des fichiers JSON. L'assistant IA n'est pas encore connecté à un modèle d'intelligence artificielle et certaines catégories restent à développer.
+
+Les prix présentés sont des repères indicatifs ou des tarifs publiés par des sources identifiées, et non des moyennes exhaustives du marché. Les menus, horaires, coordonnées et permanences des pharmacies peuvent évoluer. Les informations sensibles, notamment les contacts d'urgence, doivent être vérifiées régulièrement auprès des organismes compétents. JINA ne remplace pas les services de secours.
+
+Les photographies, menus et autres contenus de tiers restent soumis aux droits de leurs auteurs et aux licences applicables. Leur utilisation doit être vérifiée avant publication commerciale.
+
+## Autrice
+
+**Shayma** — Développement et conception de JINA.
+
+[GitHub](https://github.com/shaymkh)
+
+---
+
+**JINA — Feels like home.**
