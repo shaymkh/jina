@@ -545,3 +545,16 @@ a:focus-visible,
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
+header img[alt="JINA"] {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Adaptation sur téléphone */
+@media (max-width: 600px) {
+  header img[alt="JINA"] {
+    width: 95px;
+  }
+}

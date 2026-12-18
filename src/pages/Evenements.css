@@ -1,0 +1,91 @@
+.evenements-page { max-width: 1500px; margin: auto; padding: 20px 6% 75px; color: #0f3b2e; }
+.evenements-page * { box-sizing: border-box; }
+.evenements-hero { background: linear-gradient(115deg, #0f3b2e, #38614e); color: #fff; border-radius: 28px; min-height: 340px; padding: 38px 6%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.evenements-retour, .evenements-back { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.evenements-retour { color: white; margin-bottom: 24px; font-size: 14px; }
+.evenements-eyebrow { color: #efb29b; font-size: 12px; font-weight: 600; letter-spacing: .18em; margin: 0; }
+.evenements-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(35px, 5vw, 68px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.evenements-hero p:last-child { color: white; line-height: 1.6; margin-bottom: 0; }
+.evenements-section { margin-top: 32px; }
+.evenements-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.evenements-heading h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3vw, 40px); font-weight: 500; margin: 8px 0 20px; color: #0f3b2e; }
+.evenements-heading span { font-size: 13px; color: #68756c; }
+.evenements-search { display: flex; align-items: center; gap: 12px; border: 1px solid #e6d9ca; border-radius: 14px; padding: 14px 18px; background: white; max-width: 640px; }
+.evenements-search input { font: inherit; color: #0f3b2e; background: transparent; border: none; outline: none; width: 100%; min-width: 0; }
+.evenements-search:focus-within { outline: 2px solid #0f3b2e; }
+.evenements-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 30px; }
+.evenements-filtres button { padding: 10px 17px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 100px; font: inherit; font-size: 14px; cursor: pointer; transition: background .2s, color .2s; }
+.evenements-filtres button.active { background: #0f3b2e; color: white; border-color: #0f3b2e; }
+.evenements-groupe { margin: 24px 0 36px; }
+.evenements-groupe > h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 26px; margin: 0 0 16px; }
+.evenements-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.evenements-activite { display: flex; flex-direction: column; position: relative; align-items: flex-start; gap: 16px; min-height: 136px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 20px; padding: 20px; font: inherit; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.evenements-activite:hover { transform: translateY(-4px); box-shadow: 0 12px 24px #0f3b2e12; border-color: #c8b08a; }
+.evenements-icon { display: flex; align-items: center; justify-content: center; background: #f5e9dd; width: 52px; height: 52px; border-radius: 13px; }
+.evenements-activite strong { font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.evenements-fleche { position: absolute; top: 22px; right: 20px; color: #68756c; }
+.evenements-back { margin-bottom: 16px; color: #0f3b2e; }
+.evenements-empty { background: white; border: 1px solid #e6d9ca; border-radius: 20px; text-align: center; padding: 40px 18px; }
+.evenements-empty h3 { font-size: 18px; font-weight: 600; }
+.evenements-empty p { color: #68756c; line-height: 1.6; }
+.evenements-fiches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.evenements-fiche { background: white; border: 1px solid #e6d9ca; border-radius: 20px; overflow: hidden; min-width: 0; }
+.evenements-photo { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.evenements-fiche-content { padding: 22px; }
+.evenements-fiche h3 { margin: 0 0 12px; font-size: 20px; }
+.evenements-status, .evenements-address { display: flex; align-items: center; gap: 6px; color: #68756c; font-size: 14px; }
+.evenements-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.evenements-actions a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid #e6d9ca; border-radius: 12px; text-decoration: none; color: #0f3b2e; font-size: 14px; }
+.evenements-page button:focus-visible, .evenements-page a:focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+@media (max-width: 950px) { .evenements-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .evenements-fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .evenements-page { padding: 16px 5% 50px; } .evenements-hero { min-height: 290px; padding: 28px 22px; } .evenements-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .evenements-activite { padding: 15px; min-height: 132px; font-size: 14px; } .evenements-fleche { top: 16px; right: 14px; } .evenements-fiches { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .evenements-page * { transition: none !important; } .evenements-activite:hover { transform: none; } }
+
+
+/* Apparition douce à l’ouverture de la rubrique. */
+.evenements-section { animation: evenements-apparition .28s ease both; }
+@keyframes evenements-apparition { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .evenements-section { animation: none; } }
+
+.evenements-activite { min-height: 184px; gap: 12px; }
+.evenements-activite p { color: #68756c; font-size: 14px; line-height: 1.5; margin: 0; }
+.evenements-section > .evenements-search { margin-bottom: 20px; }
+.evenements-fiche-content p { line-height: 1.6; overflow-wrap: anywhere; }
+.evenements-fiche-content strong { display: block; margin-top: 12px; }
+@media (max-width: 600px) { .evenements-activite { min-height: 176px; } .evenements-activite p { font-size: 12px; } }
+
+.evenements-date { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:18px; }
+.evenements-date input { font:inherit; border:1px solid #e6d9ca; border-radius:12px; background:white; padding:10px 14px; color:#0f3b2e; }
+
+/* Agenda : trois rangées chronologiques, défilement horizontal. */
+.evenements-periode { margin: 32px 0 42px; }
+.evenements-periode .evenements-heading { align-items:center; margin-bottom:16px; }
+.evenements-periode .evenements-heading h2 { margin:0 0 4px; }
+.evenements-navigation { display:flex; gap:8px; }
+.evenements-navigation button { border:1px solid #e6d9ca; border-radius:50%; width:38px; height:38px; display:grid; place-items:center; background:white; color:#0f3b2e; cursor:pointer; }
+.evenements-ligne { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,calc((100% - 32px)/3)); gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; padding:2px 2px 12px; scrollbar-width:thin; }
+.evenements-ligne .evenements-fiche { scroll-snap-align:start; }
+.evenements-type { display:block; font-size:12px; color:#a54c33; margin-bottom:10px; }
+.evenements-periode-vide { display:flex; align-items:center; justify-content:center; gap:12px; padding:20px 16px; border-style:dashed; }
+.evenements-periode-vide p { margin:0; font-size:14px; }
+.evenements-filtres { margin-bottom:20px; }
+.evenements-filtres button:hover { border-color:#c8b08a; }
+@media(max-width:950px){.evenements-ligne{grid-auto-columns:calc((100% - 16px)/2);}}
+@media(max-width:600px){.evenements-ligne{grid-auto-columns:85%;gap:12px;}.evenements-periode{margin:28px 0;}.evenements-navigation button{width:32px;height:32px;}.evenements-filtres button{font-size:12px;padding:8px 12px;}}
+
+
+/* Bannière JINA : photo et dégradé vert forêt. */
+.evenements-page .evenements-hero {
+  background-image: linear-gradient(90deg, rgba(15,59,46,.97) 0%, rgba(15,59,46,.78) 35%, rgba(15,59,46,.28) 72%, rgba(15,59,46,.08) 100%), url('/images/evenements-tanger.jpg');
+  background-size: cover;
+  background-position: center 57%;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+.evenements-hero h1, .evenements-hero .evenements-retour, .evenements-hero p:last-child { color: #fff; }
+@media (max-width: 600px) {
+  .evenements-page .evenements-hero {
+    background-position: 70% center;
+    background-image: linear-gradient(90deg, rgba(15,59,46,.94), rgba(15,59,46,.52)), url('/images/evenements-tanger.jpg');
+  }
+}

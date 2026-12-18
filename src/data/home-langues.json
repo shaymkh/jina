@@ -1,0 +1,472 @@
+{
+  "fr": {
+    "tab": "Ma maison au Maroc",
+    "title": "Votre maison, même à distance.",
+    "intro": "Préparez votre arrivée et organisez vos besoins immobiliers depuis l’étranger.",
+    "home": "Mon logement",
+    "edit": "Modifier",
+    "name": "Nom du logement",
+    "area": "Quartier",
+    "type": "Type de bien",
+    "apartment": "Appartement",
+    "villa": "Villa",
+    "house": "Maison",
+    "arrival": "Prochaine arrivée",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "saved": "Logement enregistré",
+    "local": "Ces informations restent dans ce navigateur. Ne saisissez ni adresse exacte, ni codes d’accès, ni documents personnels.",
+    "services": "Comment pouvons-nous vous aider ?",
+    "serviceintro": "Sélectionnez les services nécessaires pour préparer une demande de devis.",
+    "prepare": "Préparer mon arrivée",
+    "inspect": "Vérifier mon logement",
+    "repair": "Réparations et artisans",
+    "renovate": "Travaux et rénovation",
+    "furnish": "Ameublement et installation",
+    "rent": "Gestion locative",
+    "bills": "Factures et charges",
+    "documents": "Documents et démarches",
+    "choose": "Choisissez vos prestations",
+    "date": "Date souhaitée",
+    "notes": "Précisions (sans données sensibles)",
+    "create": "Créer ma demande",
+    "request": "Ma demande",
+    "copy": "Copier la demande",
+    "copied": "Demande copiée",
+    "copyfail": "Copie indisponible : sélectionnez et copiez le texte.",
+    "history": "Mes demandes",
+    "empty": "Aucune demande enregistrée.",
+    "delete": "Supprimer",
+    "clear": "Effacer le logement",
+    "missing": "Renseignez le nom du logement et choisissez au moins un service.",
+    "dateerror": "Choisissez une date qui n’est pas passée.",
+    "requesttitle": "JINA Home — Demande de devis",
+    "draft": "Brouillon enregistré",
+    "notice": "Aucune réservation ni intervention confirmée. Vous devez transmettre la demande et obtenir un devis du professionnel.",
+    "partners": "Besoin d’un professionnel ?",
+    "partnerbutton": "Voir les conciergeries",
+    "selected": "services sélectionnés",
+    "optional": "Facultatif",
+    "servicesList": [
+      [
+        "Ménage complet",
+        "Aération et contrôle du logement",
+        "Courses avant arrivée",
+        "Préparation des lits et du linge",
+        "Nettoyage de la terrasse",
+        "Entretien de la climatisation"
+      ],
+      [
+        "Visite de contrôle",
+        "Compte rendu avec photos",
+        "Vérification des fuites et de l’humidité"
+      ],
+      [
+        "Plomberie",
+        "Électricité",
+        "Climatisation",
+        "Serrurerie",
+        "Menuiserie"
+      ],
+      [
+        "Peinture",
+        "Rénovation complète",
+        "Suivi des travaux avec photos"
+      ],
+      [
+        "Achat de mobilier",
+        "Livraison et montage",
+        "Installation électroménager"
+      ],
+      [
+        "Gestion saisonnière",
+        "Gestion des clés",
+        "Ménage entre locataires"
+      ],
+      [
+        "Suivi des charges de syndic",
+        "Rappel eau, électricité et Internet"
+      ],
+      [
+        "Accompagnement administratif",
+        "Orientation vers un notaire ou un assureur"
+      ]
+    ]
+  },
+  "en": {
+    "tab": "My home in Morocco",
+    "title": "Your home, even from afar.",
+    "intro": "Prepare your arrival and manage your property needs from abroad.",
+    "home": "My property",
+    "edit": "Edit",
+    "name": "Property name",
+    "area": "Neighbourhood",
+    "type": "Property type",
+    "apartment": "Apartment",
+    "villa": "Villa",
+    "house": "House",
+    "arrival": "Next arrival",
+    "save": "Save",
+    "cancel": "Cancel",
+    "saved": "Property saved",
+    "local": "Information stays in this browser. Do not enter exact addresses, access codes or personal documents.",
+    "services": "How can we help?",
+    "serviceintro": "Select services to prepare a quote request.",
+    "prepare": "Prepare my arrival",
+    "inspect": "Check my property",
+    "repair": "Repairs and tradespeople",
+    "renovate": "Renovation and building work",
+    "furnish": "Furnishing and installation",
+    "rent": "Rental management",
+    "bills": "Bills and charges",
+    "documents": "Documents and formalities",
+    "choose": "Choose your services",
+    "date": "Preferred date",
+    "notes": "Details (no sensitive data)",
+    "create": "Create my request",
+    "request": "My request",
+    "copy": "Copy request",
+    "copied": "Request copied",
+    "copyfail": "Copy unavailable: select and copy the text.",
+    "history": "My requests",
+    "empty": "No saved requests.",
+    "delete": "Delete",
+    "clear": "Clear property",
+    "missing": "Enter a property name and select at least one service.",
+    "dateerror": "Choose a date that is not in the past.",
+    "requesttitle": "JINA Home — Quote request",
+    "draft": "Saved draft",
+    "notice": "No booking or work is confirmed. Send the request and obtain a quote from the professional.",
+    "partners": "Need a professional?",
+    "partnerbutton": "See concierge services",
+    "selected": "services selected",
+    "optional": "Optional",
+    "servicesList": [
+      [
+        "Full cleaning",
+        "Ventilation and property check",
+        "Groceries before arrival",
+        "Bed linen preparation",
+        "Terrace cleaning",
+        "Air conditioning maintenance"
+      ],
+      [
+        "Inspection visit",
+        "Photo report",
+        "Leak and damp check"
+      ],
+      [
+        "Plumbing",
+        "Electrical work",
+        "Air conditioning",
+        "Locksmith",
+        "Carpentry"
+      ],
+      [
+        "Painting",
+        "Full renovation",
+        "Photo progress reports"
+      ],
+      [
+        "Furniture purchase",
+        "Delivery and assembly",
+        "Appliance installation"
+      ],
+      [
+        "Holiday rental management",
+        "Key management",
+        "Cleaning between guests"
+      ],
+      [
+        "Condominium charge tracking",
+        "Water, electricity and internet reminders"
+      ],
+      [
+        "Administrative support",
+        "Referral to a notary or insurer"
+      ]
+    ]
+  },
+  "nl": {
+    "tab": "Mijn huis in Marokko",
+    "title": "Je huis, ook op afstand.",
+    "intro": "Bereid je aankomst voor en regel je woningzaken vanuit het buitenland.",
+    "home": "Mijn woning",
+    "edit": "Wijzigen",
+    "name": "Naam van de woning",
+    "area": "Wijk",
+    "type": "Type woning",
+    "apartment": "Appartement",
+    "villa": "Villa",
+    "house": "Huis",
+    "arrival": "Volgende aankomst",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "saved": "Woning opgeslagen",
+    "local": "Deze gegevens blijven in deze browser. Voer geen exacte adressen, toegangscodes of persoonlijke documenten in.",
+    "services": "Waarmee kunnen we je helpen?",
+    "serviceintro": "Selecteer diensten om een offerteaanvraag voor te bereiden.",
+    "prepare": "Mijn aankomst voorbereiden",
+    "inspect": "Mijn woning controleren",
+    "repair": "Reparaties en vakmensen",
+    "renovate": "Renovatie en bouwwerkzaamheden",
+    "furnish": "Inrichting en installatie",
+    "rent": "Verhuurbeheer",
+    "bills": "Rekeningen en lasten",
+    "documents": "Documenten en formaliteiten",
+    "choose": "Kies je diensten",
+    "date": "Gewenste datum",
+    "notes": "Details (geen gevoelige gegevens)",
+    "create": "Aanvraag maken",
+    "request": "Mijn aanvraag",
+    "copy": "Aanvraag kopiëren",
+    "copied": "Aanvraag gekopieerd",
+    "copyfail": "Kopiëren niet beschikbaar: selecteer en kopieer de tekst.",
+    "history": "Mijn aanvragen",
+    "empty": "Geen opgeslagen aanvragen.",
+    "delete": "Verwijderen",
+    "clear": "Woning wissen",
+    "missing": "Vul een woningnaam in en kies minstens één dienst.",
+    "dateerror": "Kies een datum die niet in het verleden ligt.",
+    "requesttitle": "JINA Home — Offerteaanvraag",
+    "draft": "Opgeslagen concept",
+    "notice": "Geen boeking of werkzaamheden bevestigd. Verstuur de aanvraag en vraag een offerte aan.",
+    "partners": "Een professional nodig?",
+    "partnerbutton": "Bekijk conciërgediensten",
+    "selected": "diensten geselecteerd",
+    "optional": "Optioneel",
+    "servicesList": [
+      [
+        "Volledige schoonmaak",
+        "Luchten en woningcontrole",
+        "Boodschappen voor aankomst",
+        "Bedden en linnengoed klaarmaken",
+        "Terras reinigen",
+        "Onderhoud airco"
+      ],
+      [
+        "Controlebezoek",
+        "Fotorapport",
+        "Controle op lekkage en vocht"
+      ],
+      [
+        "Loodgieter",
+        "Elektriciteit",
+        "Airco",
+        "Slotenmaker",
+        "Timmerwerk"
+      ],
+      [
+        "Schilderwerk",
+        "Volledige renovatie",
+        "Voortgangsfoto’s"
+      ],
+      [
+        "Meubels kopen",
+        "Levering en montage",
+        "Installatie huishoudtoestellen"
+      ],
+      [
+        "Vakantieverhuurbeheer",
+        "Sleutelbeheer",
+        "Schoonmaak tussen gasten"
+      ],
+      [
+        "Opvolging VvE-kosten",
+        "Herinnering water, stroom en internet"
+      ],
+      [
+        "Administratieve hulp",
+        "Doorverwijzing naar notaris of verzekeraar"
+      ]
+    ]
+  },
+  "es": {
+    "tab": "Mi casa en Marruecos",
+    "title": "Tu casa, incluso a distancia.",
+    "intro": "Prepara tu llegada y organiza las necesidades de tu vivienda desde el extranjero.",
+    "home": "Mi vivienda",
+    "edit": "Editar",
+    "name": "Nombre de la vivienda",
+    "area": "Barrio",
+    "type": "Tipo de vivienda",
+    "apartment": "Apartamento",
+    "villa": "Villa",
+    "house": "Casa",
+    "arrival": "Próxima llegada",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "saved": "Vivienda guardada",
+    "local": "Los datos se guardan en este navegador. No introduzcas direcciones exactas, códigos de acceso ni documentos personales.",
+    "services": "¿Cómo podemos ayudarte?",
+    "serviceintro": "Selecciona servicios para preparar una solicitud de presupuesto.",
+    "prepare": "Preparar mi llegada",
+    "inspect": "Revisar mi vivienda",
+    "repair": "Reparaciones y profesionales",
+    "renovate": "Obras y reformas",
+    "furnish": "Mobiliario e instalación",
+    "rent": "Gestión de alquiler",
+    "bills": "Facturas y gastos",
+    "documents": "Documentos y trámites",
+    "choose": "Elige tus servicios",
+    "date": "Fecha deseada",
+    "notes": "Detalles (sin datos sensibles)",
+    "create": "Crear mi solicitud",
+    "request": "Mi solicitud",
+    "copy": "Copiar solicitud",
+    "copied": "Solicitud copiada",
+    "copyfail": "No se puede copiar: selecciona y copia el texto.",
+    "history": "Mis solicitudes",
+    "empty": "No hay solicitudes guardadas.",
+    "delete": "Eliminar",
+    "clear": "Borrar vivienda",
+    "missing": "Introduce un nombre y selecciona al menos un servicio.",
+    "dateerror": "Elige una fecha que no haya pasado.",
+    "requesttitle": "JINA Home — Solicitud de presupuesto",
+    "draft": "Borrador guardado",
+    "notice": "No hay reserva ni intervención confirmada. Envía la solicitud y pide presupuesto al profesional.",
+    "partners": "¿Necesitas un profesional?",
+    "partnerbutton": "Ver servicios de conserjería",
+    "selected": "servicios seleccionados",
+    "optional": "Opcional",
+    "servicesList": [
+      [
+        "Limpieza completa",
+        "Ventilación y revisión de vivienda",
+        "Compra antes de la llegada",
+        "Preparación de camas y ropa de cama",
+        "Limpieza de terraza",
+        "Mantenimiento del aire acondicionado"
+      ],
+      [
+        "Visita de inspección",
+        "Informe con fotos",
+        "Revisión de fugas y humedad"
+      ],
+      [
+        "Fontanería",
+        "Electricidad",
+        "Aire acondicionado",
+        "Cerrajería",
+        "Carpintería"
+      ],
+      [
+        "Pintura",
+        "Reforma integral",
+        "Seguimiento con fotos"
+      ],
+      [
+        "Compra de muebles",
+        "Entrega y montaje",
+        "Instalación de electrodomésticos"
+      ],
+      [
+        "Gestión de alquiler vacacional",
+        "Gestión de llaves",
+        "Limpieza entre huéspedes"
+      ],
+      [
+        "Seguimiento de gastos de comunidad",
+        "Recordatorio de agua, luz e internet"
+      ],
+      [
+        "Apoyo administrativo",
+        "Orientación a notario o aseguradora"
+      ]
+    ]
+  },
+  "de": {
+    "tab": "Mein Zuhause in Marokko",
+    "title": "Dein Zuhause, auch aus der Ferne.",
+    "intro": "Bereite deine Ankunft vor und organisiere deine Immobilie aus dem Ausland.",
+    "home": "Meine Immobilie",
+    "edit": "Bearbeiten",
+    "name": "Name der Immobilie",
+    "area": "Stadtviertel",
+    "type": "Immobilientyp",
+    "apartment": "Wohnung",
+    "villa": "Villa",
+    "house": "Haus",
+    "arrival": "Nächste Ankunft",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "saved": "Immobilie gespeichert",
+    "local": "Die Daten bleiben in diesem Browser. Keine genauen Adressen, Zugangscodes oder persönlichen Dokumente eingeben.",
+    "services": "Wie können wir helfen?",
+    "serviceintro": "Wähle Leistungen für eine Angebotsanfrage aus.",
+    "prepare": "Meine Ankunft vorbereiten",
+    "inspect": "Meine Immobilie überprüfen",
+    "repair": "Reparaturen und Handwerker",
+    "renovate": "Renovierung und Bauarbeiten",
+    "furnish": "Einrichtung und Installation",
+    "rent": "Mietverwaltung",
+    "bills": "Rechnungen und Nebenkosten",
+    "documents": "Dokumente und Formalitäten",
+    "choose": "Wähle deine Leistungen",
+    "date": "Wunschtermin",
+    "notes": "Details (keine sensiblen Daten)",
+    "create": "Anfrage erstellen",
+    "request": "Meine Anfrage",
+    "copy": "Anfrage kopieren",
+    "copied": "Anfrage kopiert",
+    "copyfail": "Kopieren nicht verfügbar: Text markieren und kopieren.",
+    "history": "Meine Anfragen",
+    "empty": "Keine gespeicherten Anfragen.",
+    "delete": "Löschen",
+    "clear": "Immobilie löschen",
+    "missing": "Gib einen Namen ein und wähle mindestens eine Leistung.",
+    "dateerror": "Wähle ein Datum, das nicht in der Vergangenheit liegt.",
+    "requesttitle": "JINA Home — Angebotsanfrage",
+    "draft": "Gespeicherter Entwurf",
+    "notice": "Keine Buchung oder Arbeit bestätigt. Sende die Anfrage und hole ein Angebot ein.",
+    "partners": "Brauchst du einen Fachbetrieb?",
+    "partnerbutton": "Concierge-Dienste ansehen",
+    "selected": "Leistungen ausgewählt",
+    "optional": "Optional",
+    "servicesList": [
+      [
+        "Komplettreinigung",
+        "Lüften und Wohnungscheck",
+        "Einkäufe vor Ankunft",
+        "Betten und Wäsche vorbereiten",
+        "Terrassenreinigung",
+        "Klimaanlagenwartung"
+      ],
+      [
+        "Kontrollbesuch",
+        "Fotobericht",
+        "Prüfung auf Lecks und Feuchtigkeit"
+      ],
+      [
+        "Sanitärarbeiten",
+        "Elektrik",
+        "Klimaanlage",
+        "Schlüsseldienst",
+        "Tischlerarbeiten"
+      ],
+      [
+        "Malerarbeiten",
+        "Komplettrenovierung",
+        "Baufortschritt mit Fotos"
+      ],
+      [
+        "Möbelkauf",
+        "Lieferung und Montage",
+        "Installation von Haushaltsgeräten"
+      ],
+      [
+        "Ferienvermietung",
+        "Schlüsselverwaltung",
+        "Reinigung zwischen Gästen"
+      ],
+      [
+        "Verwaltung der Gemeinschaftskosten",
+        "Erinnerung Wasser, Strom und Internet"
+      ],
+      [
+        "Administrative Unterstützung",
+        "Vermittlung zu Notar oder Versicherung"
+      ]
+    ]
+  }
+}

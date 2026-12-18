@@ -1,0 +1,32 @@
+.jina-une {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 48px 6% 68px;
+  color: #0f3b2e;
+  box-sizing: border-box;
+}
+.jina-une-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:24px; }
+.jina-une-label { color:#a54c33; font-size:12px; font-weight:700; letter-spacing:2px; margin:0 0 10px; }
+.jina-une h2 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(30px,4vw,48px); font-weight:500; line-height:1.15; margin:0 0 10px; color:#0f3b2e; }
+.jina-une-intro { color:#64695f; margin:0; line-height:1.55; }
+.jina-une-controls { display:flex; gap:8px; flex-shrink:0; }
+.jina-une-controls button { display:grid; place-items:center; width:42px; height:42px; border:1px solid #dcd4c9; border-radius:50%; background:transparent; color:#0f3b2e; cursor:pointer; }
+.jina-une-controls button:hover { background:#f5e9dd; }
+.jina-une-rail { display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 36px) / 3); gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; padding:3px 1px 14px; scrollbar-width:thin; scrollbar-color:#c8b08a transparent; }
+.jina-une-card { min-width:0; background:#fff; border:1px solid #e8dfd3; border-radius:22px; overflow:hidden; scroll-snap-align:start; display:flex; flex-direction:column; transition:box-shadow .25s ease, transform .25s ease; }
+.jina-une-card:hover { box-shadow:0 10px 24px #0f3b2e12; transform:translateY(-2px); }
+.jina-une-photo { position:relative; aspect-ratio:16/10; background:#e9dfd0; overflow:hidden; }
+.jina-une-photo img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s ease; }
+.jina-une-photo img[hidden] { display:none; }
+.jina-une-card:hover img { transform:scale(1.035); }
+.jina-une-tag { position:absolute; top:14px; left:14px; padding:7px 12px; border-radius:999px; background:#f5e9dd; color:#0f3b2e; font-size:12px; font-weight:600; }
+.jina-une-tag-new { background:#a84e35; color:white; }
+.jina-une-content { padding:20px; flex:1; display:flex; flex-direction:column; align-items:flex-start; gap:10px; }
+.jina-une-content h3 { font-family:'Playfair Display',Georgia,serif; font-size:24px; font-weight:500; line-height:1.2; margin:0; color:#0f3b2e; }
+.jina-une-content p { font-size:14px; color:#64695f; line-height:1.6; margin:0 0 6px; }
+.jina-une-link { display:inline-flex; align-items:center; gap:8px; margin-top:auto; padding:0; border:0; background:none; color:#0f3b2e; text-decoration:none; font:inherit; font-size:14px; font-weight:600; cursor:pointer; }
+.jina-une-link:hover { text-decoration:underline; }
+.jina-une button:focus-visible, .jina-une a:focus-visible { outline:2px solid #a84e35; outline-offset:3px; }
+@media (max-width:900px) { .jina-une-rail { grid-auto-columns:calc((100% - 18px) / 2); } }
+@media (max-width:600px) { .jina-une { padding:32px 5% 42px; } .jina-une-heading { align-items:flex-start; gap:10px; } .jina-une-controls { gap:5px; } .jina-une-controls button { width:35px; height:35px; } .jina-une-rail { grid-auto-columns:86%; } .jina-une-content { padding:17px; } }
+@media (prefers-reduced-motion:reduce) { .jina-une *, .jina-une *::before, .jina-une *::after { transition:none !important; scroll-behavior:auto !important; } .jina-une-card:hover, .jina-une-card:hover img { transform:none; } }

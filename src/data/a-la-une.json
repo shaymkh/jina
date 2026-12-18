@@ -1,0 +1,86 @@
+[
+  {
+    "id": "restaurants",
+    "actif": true,
+    "type": "vedette",
+    "titre": "Les bonnes adresses de Tanger",
+    "description": "Découvrez les restaurants et leurs menus avant de choisir où manger.",
+    "image": "/images/a-la-une/restaurants.jpg",
+    "categorie": "restaurants",
+    "lien": null,
+    "traductions": {
+      "en": {
+        "titre": "Where to eat in Tangier",
+        "description": "Explore restaurants and their menus before choosing where to eat."
+      },
+      "es": {
+        "titre": "Dónde comer en Tánger",
+        "description": "Descubre los restaurantes y sus cartas antes de elegir."
+      },
+      "nl": {
+        "titre": "Waar eten in Tanger?",
+        "description": "Ontdek restaurants en hun menu’s voordat je kiest."
+      },
+      "de": {
+        "titre": "Essen in Tanger",
+        "description": "Entdecken Sie Restaurants und ihre Speisekarten."
+      }
+    }
+  },
+  {
+    "id": "immobilier",
+    "actif": true,
+    "type": "vedette",
+    "titre": "Votre futur chez-vous au Maroc",
+    "description": "Explorez les programmes immobiliers et les promoteurs de Tanger.",
+    "image": "/images/a-la-une/immobilier.jpg",
+    "categorie": "immobilier",
+    "lien": null,
+    "traductions": {
+      "en": {
+        "titre": "Your future home in Morocco",
+        "description": "Explore property developments and developers in Tangier."
+      },
+      "es": {
+        "titre": "Tu futuro hogar en Marruecos",
+        "description": "Descubre proyectos inmobiliarios y promotores de Tánger."
+      },
+      "nl": {
+        "titre": "Jouw toekomstige thuis in Marokko",
+        "description": "Ontdek vastgoedprojecten en ontwikkelaars in Tanger."
+      },
+      "de": {
+        "titre": "Ihr zukünftiges Zuhause in Marokko",
+        "description": "Entdecken Sie Immobilienprojekte und Bauträger in Tanger."
+      }
+    }
+  },
+  {
+    "id": "annuaire",
+    "actif": true,
+    "type": "vedette",
+    "titre": "Les bons contacts à portée de main",
+    "description": "Retrouvez les métiers et services utiles dans notre annuaire.",
+    "image": "/images/a-la-une/annuaire.jpg",
+    "categorie": "annuaire",
+    "lien": null,
+    "traductions": {
+      "en": {
+        "titre": "Useful contacts at your fingertips",
+        "description": "Find useful trades and services in our directory."
+      },
+      "es": {
+        "titre": "Los contactos útiles a tu alcance",
+        "description": "Encuentra oficios y servicios útiles en nuestro directorio."
+      },
+      "nl": {
+        "titre": "Handige contacten binnen handbereik",
+        "description": "Vind beroepen en diensten in onze gids."
+      },
+      "de": {
+        "titre": "Nützliche Kontakte griffbereit",
+        "description": "Finden Sie Berufe und Dienstleistungen in unserem Verzeichnis."
+      }
+    }
+  }
+]

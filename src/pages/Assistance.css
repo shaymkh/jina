@@ -23,3 +23,45 @@
 .assist-page a:focus-visible,.assist-page button:focus-visible {outline:2px solid #d86a4a;outline-offset:3px;}
 @media(max-width:1000px){.assist-rubriques{grid-template-columns:repeat(3,minmax(0,1fr));}.assist-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:600px){.assist-page{padding:15px 5% 50px;}.assist-header{padding:26px 22px;}.assist-rubriques{gap:8px;}.assist-rubrique{font-size:12px;min-height:96px;}.assist-grid{grid-template-columns:1fr;}}
+.assist-page .assist-header {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(15, 59, 46, 0.97) 0%,
+      rgba(15, 59, 46, 0.75) 35%,
+      rgba(15, 59, 46, 0.15) 70%,
+      transparent 100%
+    ),
+    url('/images/assist-tanger.jpg');
+
+  background-size: cover;
+  background-position: center 60%;
+  min-height: 340px;
+  color: white;
+}
+
+.assist-header p:not(.eyebrow) {
+  color: #ffffff;
+}
+
+.assist-header .eyebrow {
+  color: #efb29b;
+}
+
+.assist-header > svg {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .assist-page .assist-header {
+    min-height: 290px;
+    background-position: 80% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(15, 59, 46, 0.95),
+        rgba(15, 59, 46, 0.35)
+      ),
+      url('/images/assist-tanger.jpg');
+  }
+}

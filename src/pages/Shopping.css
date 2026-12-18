@@ -1,0 +1,101 @@
+.shopping-page { max-width: 1500px; margin: auto; padding: 20px 6% 75px; color: #0f3b2e; }
+.shopping-page * { box-sizing: border-box; }
+.shopping-hero { background: linear-gradient(115deg, #0f3b2e, #38614e); color: #fff; border-radius: 28px; min-height: 340px; padding: 38px 6%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.shopping-retour, .shopping-back { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.shopping-retour { color: white; margin-bottom: 24px; font-size: 14px; }
+.shopping-eyebrow { color: #efb29b; font-size: 12px; font-weight: 600; letter-spacing: .18em; margin: 0; }
+.shopping-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(35px, 5vw, 68px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.shopping-hero p:last-child { color: white; line-height: 1.6; margin-bottom: 0; }
+.shopping-section { margin-top: 32px; }
+.shopping-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.shopping-heading h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3vw, 40px); font-weight: 500; margin: 8px 0 20px; color: #0f3b2e; }
+.shopping-heading span { font-size: 13px; color: #68756c; }
+.shopping-search { display: flex; align-items: center; gap: 12px; border: 1px solid #e6d9ca; border-radius: 14px; padding: 14px 18px; background: white; max-width: 640px; }
+.shopping-search input { font: inherit; color: #0f3b2e; background: transparent; border: none; outline: none; width: 100%; min-width: 0; }
+.shopping-search:focus-within { outline: 2px solid #0f3b2e; }
+.shopping-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 30px; }
+.shopping-filtres button { padding: 10px 17px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 100px; font: inherit; font-size: 14px; cursor: pointer; transition: background .2s, color .2s; }
+.shopping-filtres button.active { background: #0f3b2e; color: white; border-color: #0f3b2e; }
+.shopping-groupe { margin: 24px 0 36px; }
+.shopping-groupe > h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 26px; margin: 0 0 16px; }
+.shopping-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.shopping-activite { display: flex; flex-direction: column; position: relative; align-items: flex-start; gap: 16px; min-height: 136px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 20px; padding: 20px; font: inherit; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.shopping-activite:hover { transform: translateY(-4px); box-shadow: 0 12px 24px #0f3b2e12; border-color: #c8b08a; }
+.shopping-icon { display: flex; align-items: center; justify-content: center; background: #f5e9dd; width: 52px; height: 52px; border-radius: 13px; }
+.shopping-activite strong { font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.shopping-fleche { position: absolute; top: 22px; right: 20px; color: #68756c; }
+.shopping-back { margin-bottom: 16px; color: #0f3b2e; }
+.shopping-empty { background: white; border: 1px solid #e6d9ca; border-radius: 20px; text-align: center; padding: 40px 18px; }
+.shopping-empty h3 { font-size: 18px; font-weight: 600; }
+.shopping-empty p { color: #68756c; line-height: 1.6; }
+.shopping-fiches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.shopping-fiche { background: white; border: 1px solid #e6d9ca; border-radius: 20px; overflow: hidden; min-width: 0; }
+.shopping-photo { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.shopping-fiche-content { padding: 22px; }
+.shopping-fiche h3 { margin: 0 0 12px; font-size: 20px; }
+.shopping-status, .shopping-address { display: flex; align-items: center; gap: 6px; color: #68756c; font-size: 14px; }
+.shopping-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.shopping-actions a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid #e6d9ca; border-radius: 12px; text-decoration: none; color: #0f3b2e; font-size: 14px; }
+.shopping-page button:focus-visible, .shopping-page a:focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+@media (max-width: 950px) { .shopping-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .shopping-fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .shopping-page { padding: 16px 5% 50px; } .shopping-hero { min-height: 290px; padding: 28px 22px; } .shopping-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .shopping-activite { padding: 15px; min-height: 132px; font-size: 14px; } .shopping-fleche { top: 16px; right: 14px; } .shopping-fiches { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .shopping-page * { transition: none !important; } .shopping-activite:hover { transform: none; } }
+
+
+/* Apparition douce à l’ouverture de la rubrique. */
+.shopping-section { animation: shopping-apparition .28s ease both; }
+@keyframes shopping-apparition { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .shopping-section { animation: none; } }
+
+.shopping-activite { min-height: 184px; gap: 12px; }
+.shopping-activite p { color: #68756c; font-size: 14px; line-height: 1.5; margin: 0; }
+.shopping-section > .shopping-search { margin-bottom: 20px; }
+.shopping-fiche-content p { line-height: 1.6; overflow-wrap: anywhere; }
+.shopping-fiche-content strong { display: block; margin-top: 12px; }
+@media (max-width: 600px) { .shopping-activite { min-height: 176px; } .shopping-activite p { font-size: 12px; } }
+
+.shopping-lieux { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.shopping-tags { display:flex; flex-wrap:wrap; gap:7px; margin:15px 0; }
+.shopping-tags span { background:#f5e9dd; border-radius:100px; padding:6px 10px; font-size:12px; }
+.shopping-actions button { display:inline-flex; align-items:center; gap:6px; border:0; border-radius:12px; padding:10px 12px; background:#0f3b2e; color:white; font:inherit; font-size:14px; cursor:pointer; }
+.shopping-plan { border:1px solid #e6d9ca; border-radius:20px; background:white; padding:20px; margin:18px 0; }
+.shopping-plan-toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.shopping-plan-toolbar button { background:white; border:1px solid #e6d9ca; border-radius:10px; padding:8px; color:#0f3b2e; cursor:pointer; }
+.shopping-plan-scroll { overflow:auto; max-height:65vh; margin-top:12px; border-radius:12px; }
+.shopping-plan-image { position:relative; }
+.shopping-plan-image img { width:100%; display:block; }
+.shopping-pin { position:absolute; transform:translate(-50%,-50%); background:#0f3b2e; color:white; border:2px solid white; box-shadow:0 2px 6px #0004; width:34px; height:34px; border-radius:50%; cursor:pointer; font:inherit; font-size:12px; }
+.shopping-pin.active { background:#d86a4a; }
+.shopping-produit-select { margin:12px 0; padding:12px; max-width:100%; font:inherit; background:white; color:#0f3b2e; border:1px solid #e6d9ca; border-radius:12px; }
+.shopping-selected { border-color:#d86a4a; }
+@media(max-width:950px){.shopping-lieux{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.shopping-lieux{grid-template-columns:1fr;}.shopping-plan{padding:14px;}}
+
+
+/* Bannière JINA Shopping — photo du souk */
+.shopping-page .shopping-hero {
+  background-color: #0f3b2e;
+  background-image: linear-gradient(90deg,
+    rgba(15, 59, 46, .95) 0%,
+    rgba(15, 59, 46, .78) 28%,
+    rgba(15, 59, 46, .30) 62%,
+    rgba(15, 59, 46, .08) 100%),
+    url('/images/shopping/shopping-tanger.jpg');
+  background-size: cover;
+  background-position: center 48%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.shopping-page .shopping-hero h1,
+.shopping-page .shopping-hero p:last-child,
+.shopping-page .shopping-retour { color: #fff; }
+.shopping-page .shopping-eyebrow { color: #efb29b; }
+
+@media (max-width: 600px) {
+  .shopping-page .shopping-hero {
+    background-position: 35% center;
+    background-image: linear-gradient(90deg,
+      rgba(15, 59, 46, .92), rgba(15, 59, 46, .46)),
+      url('/images/shopping/shopping-tanger.jpg');
+  }
+}

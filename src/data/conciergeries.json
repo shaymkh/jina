@@ -1,0 +1,80 @@
+[
+  {
+    "nom": "Oum Noor",
+    "services": [
+      "location",
+      "distance",
+      "menage"
+    ],
+    "commission": 20,
+    "base": "revenus",
+    "site": "https://oumnoorconciergerie.com/",
+    "ville": "Tanger",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "nom": "Cyla Home",
+    "services": [
+      "location",
+      "distance",
+      "menage",
+      "maintenance"
+    ],
+    "commission": 20,
+    "base": "net",
+    "site": "https://cylahome.com/",
+    "telephone": "+212617857164",
+    "ville": "Tanger",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "nom": "Warden Properties",
+    "services": [
+      "residence",
+      "maintenance"
+    ],
+    "commission": null,
+    "site": "https://warden.ma/",
+    "telephone": "+212675649480",
+    "ville": "Tanger",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "nom": "Bayt Diyafah",
+    "services": [
+      "location",
+      "menage",
+      "maintenance"
+    ],
+    "commission": null,
+    "site": "https://baytdiyafah.ma/services",
+    "ville": "Tanger",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "nom": "Conciera",
+    "services": [
+      "location"
+    ],
+    "commission": null,
+    "site": "https://www.conciera.ma/conciergerie-tanger/",
+    "ville": "Tanger",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "nom": "Hostea",
+    "services": [
+      "location"
+    ],
+    "commission": null,
+    "site": "https://hostea.ma/",
+    "ville": "Tanger",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  }
+]

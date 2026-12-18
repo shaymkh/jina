@@ -1,0 +1,172 @@
+[
+  {
+    "id": "spa",
+    "groupe": "bienetre",
+    "icone": "Sparkles",
+    "fr": "Spa",
+    "en": "Spa",
+    "es": "Spa",
+    "nl": "Spa",
+    "de": "Spa"
+  },
+  {
+    "id": "hammam",
+    "groupe": "bienetre",
+    "icone": "Droplets",
+    "fr": "Hammam",
+    "en": "Hammam",
+    "es": "Hammam",
+    "nl": "Hammam",
+    "de": "Hamam"
+  },
+  {
+    "id": "salle-sport",
+    "groupe": "bienetre",
+    "icone": "Dumbbell",
+    "fr": "Salle de sport",
+    "en": "Gym",
+    "es": "Gimnasio",
+    "nl": "Sportschool",
+    "de": "Fitnessstudio"
+  },
+  {
+    "id": "pilates",
+    "groupe": "bienetre",
+    "icone": "HeartPulse",
+    "fr": "Salle de Pilates",
+    "en": "Pilates studio",
+    "es": "Estudio de pilates",
+    "nl": "Pilatesstudio",
+    "de": "Pilatesstudio"
+  },
+  {
+    "id": "padel",
+    "groupe": "raquettes",
+    "icone": "Circle",
+    "fr": "Padel",
+    "en": "Padel",
+    "es": "Pádel",
+    "nl": "Padel",
+    "de": "Padel"
+  },
+  {
+    "id": "tennis",
+    "groupe": "raquettes",
+    "icone": "CircleDot",
+    "fr": "Club de tennis",
+    "en": "Tennis club",
+    "es": "Club de tenis",
+    "nl": "Tennisclub",
+    "de": "Tennisclub"
+  },
+  {
+    "id": "foot-salle",
+    "groupe": "collectifs",
+    "icone": "Goal",
+    "fr": "Foot en salle",
+    "en": "Indoor football",
+    "es": "Fútbol sala",
+    "nl": "Zaalvoetbal",
+    "de": "Hallenfußball"
+  },
+  {
+    "id": "stade-foot",
+    "groupe": "collectifs",
+    "icone": "Goal",
+    "fr": "Stade de foot",
+    "en": "Football stadium",
+    "es": "Estadio de fútbol",
+    "nl": "Voetbalstadion",
+    "de": "Fußballstadion"
+  },
+  {
+    "id": "basket",
+    "groupe": "collectifs",
+    "icone": "Circle",
+    "fr": "Terrain de basket",
+    "en": "Basketball court",
+    "es": "Cancha de baloncesto",
+    "nl": "Basketbalveld",
+    "de": "Basketballplatz"
+  },
+  {
+    "id": "boxe",
+    "groupe": "combat",
+    "icone": "Hand",
+    "fr": "Club de boxe",
+    "en": "Boxing club",
+    "es": "Club de boxeo",
+    "nl": "Boksclub",
+    "de": "Boxclub"
+  },
+  {
+    "id": "arts-martiaux",
+    "groupe": "combat",
+    "icone": "ShieldCheck",
+    "fr": "Arts martiaux",
+    "en": "Martial arts",
+    "es": "Artes marciales",
+    "nl": "Vechtsporten",
+    "de": "Kampfsport"
+  },
+  {
+    "id": "equitation",
+    "groupe": "pleinair",
+    "icone": "Footprints",
+    "fr": "Équitation / chevaux",
+    "en": "Horse riding",
+    "es": "Equitación",
+    "nl": "Paardrijden",
+    "de": "Reiten"
+  },
+  {
+    "id": "skate",
+    "groupe": "pleinair",
+    "icone": "Activity",
+    "fr": "Skate / skatepark",
+    "en": "Skateboarding / skatepark",
+    "es": "Skate / skatepark",
+    "nl": "Skateboarden / skatepark",
+    "de": "Skate / Skatepark"
+  },
+  {
+    "id": "golf",
+    "groupe": "pleinair",
+    "icone": "Flag",
+    "fr": "Golf",
+    "en": "Golf",
+    "es": "Golf",
+    "nl": "Golf",
+    "de": "Golf"
+  },
+  {
+    "id": "paddle",
+    "groupe": "aquatiques",
+    "icone": "Waves",
+    "fr": "Paddle nautique",
+    "en": "Stand-up paddleboarding",
+    "es": "Paddle surf",
+    "nl": "Stand-up paddling",
+    "de": "Stand-up-Paddling"
+  },
+  {
+    "id": "natation",
+    "groupe": "aquatiques",
+    "icone": "Waves",
+    "fr": "Natation / piscine",
+    "en": "Swimming / pool",
+    "es": "Natación / piscina",
+    "nl": "Zwemmen / zwembad",
+    "de": "Schwimmen / Schwimmbad"
+  },
+  {
+    "id": "plongee",
+    "groupe": "aquatiques",
+    "icone": "LifeBuoy",
+    "fr": "Plongée",
+    "en": "Diving",
+    "es": "Buceo",
+    "nl": "Duiken",
+    "de": "Tauchen"
+  }
+]

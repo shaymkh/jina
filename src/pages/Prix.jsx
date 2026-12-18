@@ -7,6 +7,7 @@ import {
 import tarifs from '../data/prix.json'
 import textes from '../data/prix-langues.json'
 import './Prix.css'
+import './PrixRetour.css'
 
 const icones = {
   taxi: CarFront, restaurant: Utensils, location: KeyRound,
@@ -44,11 +45,11 @@ export default function Prix({ retour, langue = 'fr' }) {
 
   return (
     <main className="prix-page">
-      <button type="button" className="prix-retour" onClick={retour}>
-        <ArrowLeft size={18}/>{t('retour')}
-      </button>
       <section className="prix-header">
         <div className="prix-header-contenu">
+          <button type="button" className="prix-retour" onClick={retour}>
+            <ArrowLeft size={18}/>{t('retour')}
+          </button>
           <p className="prix-eyebrow">JINA PRIX · TANGER</p>
           <h1>{questions[langue] || questions.fr}</h1>
           <p>{t('intro')}</p>

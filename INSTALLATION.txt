@@ -1,0 +1,17 @@
+JINA Change — installation
+1. Décompresser à la racine du projet. Les trois nouveaux fichiers ne remplacent pas App.jsx.
+2. Dans src/App.jsx, ajouter :
+import Change, { texteChange } from './pages/Change'
+import { ArrowLeftRight } from 'lucide-react'
+(Si ArrowLeftRight existe déjà dans l'import lucide-react, ne pas le réimporter.)
+3. Dans categories, ajouter après prix (avec une virgule entre les objets) :
+{ id: 'change', Icon: ArrowLeftRight }
+4. Au début de function t(cle), ajouter :
+if (cle === 'change') return texteChange(langue, 'titre')
+if (cle === 'change_desc') return texteChange(langue, 'intro')
+5. Dans le rendu, juste avant le cas maison ou restaurants, ajouter la branche change. Exemple en remplaçant le début du rendu des catégories :
+{categorieActive === 'change' ? (
+  <Change retour={retourAccueil} langue={langue} />
+) : categorieActive === 'restaurants' ? (
+6. Ajouter 'change' dans la liste des id de ouvrirCategorie pour remonter en haut.
+Vérifier sur navigateur. Aucune clé API nécessaire. Les taux sont saisis manuellement. Les agréments restent non vérifiés jusqu'à contrôle officiel. Les coordonnées GPS nulles seront à compléter pour JINA Map. Les liens Localiser ouvrent Google Maps avec le nom et l'adresse ; aucune position inventée.

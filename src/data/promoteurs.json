@@ -1,0 +1,210 @@
+[
+  {
+    "id": "aafer",
+    "nom": "Groupe AAFER Immobilier",
+    "sigle": "AAFER",
+    "site": "https://aaferimmobilier.com/",
+    "source": "https://aaferimmobilier.com/contact/",
+    "bureau": "Tangier Offshore Plaza, Borj Al Andalous I, 1er étage, route de Malabata, Tanger, Maroc",
+    "telephone": null,
+    "email": "contact@aaferimmobilier.com",
+    "autres_projets": [
+      "Borj Al Andalous III"
+    ],
+    "logo": "/images/promoteurs/aafer.png",
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "jabbar",
+    "nom": "Groupe Jabbar Immobilier",
+    "sigle": "JABBAR",
+    "site": "https://www.jabbarimmobilier.com/",
+    "source": "https://www.jabbarimmobilier.com/contact",
+    "bureau": "Tangier Offshore Plaza, Noor Tower, 1er étage, bureau 7, route de Malabata, Tanger, Maroc",
+    "telephone": "+212603493799",
+    "email": "contact@jabbarimmobilier.com",
+    "autres_projets": [
+      "Chams Achakkar"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "sgh",
+    "nom": "SGH Maroc",
+    "sigle": "SGH",
+    "site": "https://www.sgh-maroc.com/",
+    "source": "https://www.sgh-maroc.com/",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "amanah",
+    "nom": "Groupe Amanah Real Estate",
+    "sigle": "AMANAH",
+    "site": "https://amanah.ma/",
+    "source": "https://amanah.ma/nos-projets/",
+    "bureau": "Angle avenue Abdellah Guennoun et rue Abi Jarir Tabari, Tanger, Maroc",
+    "telephone": "+212539343784",
+    "email": null,
+    "autres_projets": [
+      "Al Madina Résidence",
+      "Ocean View"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "sbai",
+    "nom": "Groupe SBAI Abdelhai",
+    "sigle": "SBAI",
+    "site": "https://www.sbai-abdelhai.com/fr",
+    "source": "https://www.sbai-abdelhai.com/fr/projets",
+    "bureau": "184 Borj Khalij, Tanger, Maroc",
+    "telephone": "+212539943112",
+    "email": "sbaiabdlhaie@gmail.com",
+    "autres_projets": [
+      "Triple Towers",
+      "Del Costa 2"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "abdalas",
+    "nom": "Groupe Abdalas",
+    "sigle": "ABDALAS",
+    "site": "https://www.groupe-abdalas.com/",
+    "source": "https://www.groupe-abdalas.com/appartements",
+    "bureau": "Sidi Driss, Tanger, Maroc",
+    "telephone": null,
+    "email": null,
+    "autres_projets": [],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "noreba",
+    "nom": "Groupe Noreba",
+    "sigle": "NOREBA",
+    "site": "https://noreba.co/",
+    "source": "https://noreba.co/",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [
+      "Noreba View"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "jaghaoui",
+    "nom": "Groupe El Jaghaoui",
+    "sigle": "EL JAGHAOUI",
+    "site": null,
+    "source": "https://www.levanaproperties.com/fr/projet/?city=tangier",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [
+      "Kings Peak Tower",
+      "South Tower",
+      "El Jaghaoui Tower"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "chantah",
+    "nom": "Groupe Chantah",
+    "sigle": "CHANTAH",
+    "site": null,
+    "source": "https://www.promoteurimmobiliermaroc.com/promoteurs/",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "chaimaa",
+    "nom": "Groupe Chaimaa",
+    "sigle": "CHAIMAA",
+    "site": "https://groupechaimaa.com/",
+    "source": "https://groupechaimaa.com/tanja_balia/",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [
+      "Les Allées de Tanger"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "loulidi",
+    "nom": "Groupe Loulidi – GPL Immobilier",
+    "sigle": "GPL",
+    "site": null,
+    "source": "https://www.levanaproperties.com/fr/promotor/groupe-loulidi-immobilier/",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [
+      "Les Jardins de l’Éden",
+      "Le Saphir",
+      "Avina"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "abaakil",
+    "nom": "T. Abaakil Immobilier",
+    "sigle": "T. ABAAKIL",
+    "site": null,
+    "source": "https://www.levanaproperties.com/fr/promotor/t-abaakil-immobilier/",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [
+      "Les Jardins de Mesnana Golf"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  },
+  {
+    "id": "alomrane",
+    "nom": "Groupe Al Omrane",
+    "sigle": "AL OMRANE",
+    "site": "https://www.alomrane.gov.ma/",
+    "source": "https://www.alomrane.gov.ma/Notre-reseau/Al-omrane-tanger-tetouan-al-hoceima/Avis-de-vente/Avis-de-vente-a-guichet-ouvert-projet-ibn-khaldoun-tr2-b2",
+    "bureau": null,
+    "telephone": null,
+    "email": null,
+    "autres_projets": [
+      "Ibn Khaldoun TR2-B2"
+    ],
+    "logo": null,
+    "partenaire": false,
+    "date_consultation": "2026-12-16"
+  }
+]

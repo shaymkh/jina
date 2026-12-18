@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ecoles",
+    "icone": "School",
+    "fr": "Écoles et lycées internationaux / privés",
+    "en": "International and private schools",
+    "es": "Colegios e institutos internacionales y privados",
+    "nl": "Internationale en privéscholen",
+    "de": "Internationale Schulen und Privatschulen",
+    "description": {
+      "fr": "Écoles primaires, collèges et lycées.",
+      "en": "Primary and secondary schools.",
+      "es": "Centros de primaria y secundaria.",
+      "nl": "Basis- en middelbare scholen.",
+      "de": "Grundschulen und weiterführende Schulen."
+    }
+  },
+  {
+    "id": "superieur",
+    "icone": "GraduationCap",
+    "fr": "Enseignement supérieur",
+    "en": "Higher education",
+    "es": "Educación superior",
+    "nl": "Hoger onderwijs",
+    "de": "Hochschulbildung",
+    "description": {
+      "fr": "Universités, écoles d’ingénieurs et de commerce.",
+      "en": "Universities, engineering and business schools.",
+      "es": "Universidades, escuelas de ingeniería y de negocios.",
+      "nl": "Universiteiten, technische hogescholen en businessscholen.",
+      "de": "Universitäten, Ingenieur- und Wirtschaftshochschulen."
+    }
+  },
+  {
+    "id": "langues",
+    "icone": "Languages",
+    "fr": "Centres de langues",
+    "en": "Language centres",
+    "es": "Centros de idiomas",
+    "nl": "Talencentra",
+    "de": "Sprachzentren",
+    "description": {
+      "fr": "Cours et formations linguistiques.",
+      "en": "Language courses and training.",
+      "es": "Cursos y formación en idiomas.",
+      "nl": "Taalcursussen en opleidingen.",
+      "de": "Sprachkurse und Weiterbildungen."
+    }
+  },
+  {
+    "id": "livres",
+    "icone": "BookOpen",
+    "fr": "Bibliothèques et librairies",
+    "en": "Libraries and bookshops",
+    "es": "Bibliotecas y librerías",
+    "nl": "Bibliotheken en boekhandels",
+    "de": "Bibliotheken und Buchhandlungen",
+    "description": {
+      "fr": "Lecture, livres et espaces d’étude.",
+      "en": "Reading, books and study spaces.",
+      "es": "Lectura, libros y espacios de estudio.",
+      "nl": "Lezen, boeken en studieruimtes.",
+      "de": "Lesen, Bücher und Lernräume."
+    }
+  }
+]

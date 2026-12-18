@@ -1,0 +1,50 @@
+[
+  {
+    "id": "publiques",
+    "icone": "Waves",
+    "fr": "Plages publiques",
+    "en": "Public beaches",
+    "es": "Playas públicas",
+    "nl": "Openbare stranden",
+    "de": "Öffentliche Strände",
+    "description": {
+      "fr": "Les plages et le littoral de Tanger.",
+      "en": "Tangier’s beaches and coastline.",
+      "es": "Las playas y la costa de Tánger.",
+      "nl": "De stranden en kust van Tanger.",
+      "de": "Strände und Küste von Tanger."
+    }
+  },
+  {
+    "id": "privees",
+    "icone": "Umbrella",
+    "fr": "Espaces de plage privés ou aménagés",
+    "en": "Private or equipped beach areas",
+    "es": "Zonas de playa privadas o equipadas",
+    "nl": "Privéstranden en ingerichte strandzones",
+    "de": "Private oder ausgestattete Strandbereiche",
+    "description": {
+      "fr": "Transats, parasols et services : tarifs à vérifier.",
+      "en": "Sunbeds, umbrellas and services: rates to check.",
+      "es": "Tumbonas, sombrillas y servicios: precios por confirmar.",
+      "nl": "Ligbedden, parasols en diensten: tarieven te controleren.",
+      "de": "Liegen, Sonnenschirme und Services: Preise prüfen."
+    }
+  },
+  {
+    "id": "beach-clubs",
+    "icone": "Sun",
+    "fr": "Beach clubs",
+    "en": "Beach clubs",
+    "es": "Clubes de playa",
+    "nl": "Beachclubs",
+    "de": "Beachclubs",
+    "description": {
+      "fr": "Détente, restauration et espaces en bord de mer.",
+      "en": "Relaxation, dining and seaside spaces.",
+      "es": "Relax, restauración y espacios junto al mar.",
+      "nl": "Ontspanning, eten en plekken aan zee.",
+      "de": "Entspannung, Gastronomie und Bereiche am Meer."
+    }
+  }
+]

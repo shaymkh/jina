@@ -149,7 +149,9 @@
     "instagram": null,
     "horaires": "12h00 - 01h00 / Jusqu’à 02h00 en été",
     "site_web": "https://www.barcelo.com/fr-fr/barcelo-tanger/gastronomie/b-heaven-rooftop-bar/",
-    "images": ["public/images/restaurants/barcelo.JPG"],
+    "images": [
+      "public/images/restaurants/barcelo.JPG"
+    ],
     "menu": null,
     "type_menu": null,
     "partenaire": false,
@@ -739,7 +741,7 @@
     "site_web": "https://safranbykoyatanger.com/",
     "image": null,
     "images": [],
-    "menu": "https://safranbykoyatanger.com/menu-safranbykoya-tanger/",
+    "menu": "https://safranbykoyatanger.com/wp-content/uploads/2026/08/Safran-Tanger-Menu-826-fr.pdf",
     "type_menu": "web",
     "partenaire": false,
     "verifie_par_jina": false,
@@ -838,6 +840,83 @@
     "sources_complementaires": [],
     "menu_a_verifier": null,
     "notes_verification": "Café de Playa Blanca ; téléphone et carte non trouvés. Horaires d’annuaire à confirmer.",
+    "categorie_financiere_estimee": true
+  },
+  {
+    "id": 27,
+    "nom": "Benny's",
+    "ville": "Tanger",
+    "quartier": "Iberia",
+    "adresse": "118 avenue Sidi Mohamed Ben Abdellah, Tanger",
+    "cuisine": [
+      "Brunch",
+      "Glaces et desserts"
+    ],
+    "categorie_financiere": 1,
+    "devise": "MAD",
+    "telephone": "+212610705053",
+    "whatsapp": null,
+    "email": null,
+    "instagram": "https://www.instagram.com/bennys.tanger/",
+    "horaires": "Tous les jours : 08h00 - 01h00 (à confirmer)",
+    "site_web": null,
+    "image": "/images/restaurants/bennys-1.webp",
+    "images": [
+      "/images/restaurants/bennys-1.webp",
+      "/images/restaurants/bennys-2.webp",
+      "/images/restaurants/bennys-3.webp"
+    ],
+    "menu": "https://scan.feadys.com/?uidEts=XQOcBvqbLhOdmx8PTgtTA6eSRCs1&OrderOnline=false&utm_source=restaurantguru&utm_medium=referral",
+    "type_menu": "web",
+    "partenaire": false,
+    "verifie_par_jina": false,
+    "date_consultation": "2026-12-18",
+    "source": "https://sam.ma/restaurant/benny-s-tanger",
+    "sources_complementaires": [
+      "https://lumentables.com/restaurants/tangier/bennys?lang=fr",
+      "https://sam.ma/blog/brunch-tanger"
+    ],
+    "menu_a_verifier": null,
+    "notes_verification": "Adresse Iberia uniquement. Horaires variables selon les sources. Menu d’annuaire à confirmer. Photos : SAM.ma ; autorisation de réutilisation à obtenir avant publication.",
+    "categorie_financiere_estimee": true
+  },
+  {
+    "id": 28,
+    "nom": "Crumby",
+    "ville": "Tanger",
+    "quartier": "Iberia",
+    "adresse": "Résidence Salem, rue de Grenade, Tanger",
+    "cuisine": [
+      "Brunch",
+      "Internationale",
+      "Glaces et desserts"
+    ],
+    "categorie_financiere": 2,
+    "devise": "MAD",
+    "telephone": "+212539334973",
+    "whatsapp": null,
+    "email": null,
+    "instagram": "https://www.instagram.com/crumby_tangier/",
+    "horaires": "Lun - Ven : 08h30 - 22h00 / Sam - Dim : 09h00 - 23h00 (à confirmer)",
+    "site_web": "https://crumby.ma/",
+    "image": "/images/restaurants/crumby-1.png",
+    "images": [
+      "/images/restaurants/crumby-1.png",
+      "/images/restaurants/crumby-2.png",
+      "/images/restaurants/crumby-3.png"
+    ],
+    "menu": "https://scan.feadys.com/?OrderOnline=false&origin=instagram&uidEts=P6R6eIrhP9e9CG5UY7xHuVdKaSs1",
+    "type_menu": "web",
+    "partenaire": false,
+    "verifie_par_jina": false,
+    "date_consultation": "2026-12-18",
+    "source": "https://crumby.ma/",
+    "sources_complementaires": [
+      "https://fr.restaurantguru.com/Crumby-Tangier",
+      "https://sam.ma/restaurant/crumby-tangier-ma9w"
+    ],
+    "menu_a_verifier": null,
+    "notes_verification": "Horaires du site officiel. Téléphone issu des annuaires : le site officiel affiche un autre numéro ; à confirmer. Photos du site officiel ; autorisation de réutilisation à obtenir avant publication.",
     "categorie_financiere_estimee": true
   }
 ]

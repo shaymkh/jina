@@ -1,0 +1,64 @@
+[
+  {
+    "id": "rswanlocation",
+    "nom": "Rswanlocation",
+    "demo": false,
+    "accord": true,
+    "telephone": "+212713413968",
+    "whatsapp": "+212713413968",
+    "adresse": "Résidence Gardénia, bloc D, RDV, Tanger 90000",
+    "logo": null,
+    "couverture": null,
+    "site_web": null,
+    "vehicules": [
+      {
+        "prix_jour": null,
+        "image": null,
+        "caution": null,
+        "assurance": null,
+        "kilometrage": null,
+        "conditions": null,
+        "id": "clio5-grise",
+        "nom": "Renault Clio 5",
+        "boite": "automatique",
+        "couleur": "grise"
+      },
+      {
+        "prix_jour": null,
+        "image": null,
+        "caution": null,
+        "assurance": null,
+        "kilometrage": null,
+        "conditions": null,
+        "id": "clio5-noire",
+        "nom": "Renault Clio 5",
+        "boite": "automatique",
+        "couleur": "noire"
+      },
+      {
+        "prix_jour": null,
+        "image": null,
+        "caution": null,
+        "assurance": null,
+        "kilometrage": null,
+        "conditions": null,
+        "id": "208-1",
+        "nom": "Peugeot 208",
+        "boite": "manuelle",
+        "numero": 1
+      },
+      {
+        "prix_jour": null,
+        "image": null,
+        "caution": null,
+        "assurance": null,
+        "kilometrage": null,
+        "conditions": null,
+        "id": "208-2",
+        "nom": "Peugeot 208",
+        "boite": "manuelle",
+        "numero": 2
+      }
+    ]
+  }
+]

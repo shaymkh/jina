@@ -1,0 +1,25 @@
+/* Le lien de bureau utilise les mêmes styles que les autres liens de navigation. */
+.navbar .nav-links { align-items: center; }
+.navbar .nav-links .jina-map-nav { white-space: nowrap; }
+.navbar .nav-right .jina-map-mobile { display: none; }
+.navbar .jina-map-nav:focus-visible, .navbar .jina-map-mobile:focus-visible, .jina-map-back:focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+.jina-map-page { max-width: 1500px; margin: 0 auto; padding: 20px 6% 70px; color: #0f3b2e; }
+.jina-map-hero { background: #0f3b2e; color: white; border-radius: 28px; padding: 38px 6%; }
+.jina-map-back { display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; color: white; font: inherit; padding: 0; cursor: pointer; margin-bottom: 24px; }
+.jina-map-hero .jina-map-eyebrow { color: #efb29b; letter-spacing: 2px; font-size: 12px; font-weight: 600; }
+.jina-map-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(32px, 5vw, 64px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.jina-map-hero p { color: white; line-height: 1.6; margin-bottom: 0; }
+.jina-map-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 230px; padding: 24px; text-align: center; background: #fff; border: 1px solid #e6d9cb; border-radius: 22px; margin-top: 24px; gap: 10px; }
+.jina-map-placeholder h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(22px, 3vw, 32px); font-weight: 500; margin: 0; }
+.jina-map-placeholder p { margin: 0; color: #64695f; }
+@media (max-width: 900px) {
+  .navbar .nav-links .jina-map-nav { display: none; }
+  .navbar .nav-right .jina-map-mobile { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: inherit; text-decoration: none; padding: 4px; }
+}
+@media (max-width: 600px) {
+  .jina-map-page { padding: 16px 5% 48px; }
+  .jina-map-hero { padding: 26px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .navbar .jina-map-nav, .navbar .jina-map-mobile { transition: none; }
+}

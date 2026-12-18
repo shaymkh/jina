@@ -425,3 +425,57 @@
   }
 
 }
+.restaurants-page .restaurants-header {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(15, 59, 46, 0.97) 0%,
+      rgba(15, 59, 46, 0.75) 35%,
+      rgba(15, 59, 46, 0.15) 70%,
+      transparent 100%
+    ),
+    url('/images/restaurants-tanger.jpg');
+
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+  min-height: 340px;
+  color: white;
+  border-radius: 28px;
+}
+
+.restaurants-header h1 {
+  color: #ffffff;
+}
+
+.restaurants-header h1 em {
+  color: #efb29b;
+}
+
+.restaurants-header .restaurants-intro {
+  color: #ffffff;
+}
+
+.restaurants-header .restaurants-eyebrow {
+  color: #efb29b;
+}
+
+.restaurants-header .restaurants-retour {
+  color: #ffffff;
+}
+
+/* Adaptation sur téléphone */
+
+@media (max-width: 600px) {
+  .restaurants-page .restaurants-header {
+    min-height: 290px;
+    background-position: 75% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(15, 59, 46, 0.95),
+        rgba(15, 59, 46, 0.35)
+      ),
+      url('/images/restaurants-tanger.jpg');
+  }
+}

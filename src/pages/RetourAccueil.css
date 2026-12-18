@@ -1,0 +1,40 @@
+/* Bouton de retour : même présentation que JINA Assist et JINA Drive. */
+.property-page .property-hero.property-hero-retour {
+  align-items: flex-start;
+  padding: 38px 6%;
+}
+
+.property-hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.property-page .property-hero .property-back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 24px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  cursor: pointer;
+  text-align: left;
+}
+
+.property-back-home svg {
+  flex-shrink: 0;
+}
+
+.property-page .property-hero .property-back-home:hover {
+  opacity: .8;
+}
+
+@media (max-width: 620px) {
+  .property-page .property-hero.property-hero-retour {
+    padding: 26px 22px;
+  }
+}

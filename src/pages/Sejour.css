@@ -1,0 +1,62 @@
+.sejour-page { max-width: 1500px; margin: auto; padding: 20px 6% 75px; color: #0f3b2e; }
+.sejour-page * { box-sizing: border-box; }
+.sejour-hero { border-radius: 28px; min-height: 340px; padding: 38px 6%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; background: linear-gradient(115deg,#0f3b2e,#38614e); color: white; }
+.sejour-retour { display: inline-flex; gap: 9px; align-items: center; margin: 0 0 24px; padding: 0; border: 0; color: white; background: transparent; font: inherit; font-size: 14px; cursor: pointer; }
+.sejour-eyebrow { color: #efb29b; font-size: 12px; font-weight: 600; letter-spacing: .18em; margin: 0; }
+.sejour-hero h1 { font-family: 'Playfair Display',Georgia,serif; font-size: clamp(35px,5vw,68px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.sejour-hero p:last-child { color: white; line-height: 1.6; margin-bottom: 0; }
+.sejour-overview { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); align-items: center; gap: 24px; border: 1px solid #e6d9ca; border-radius: 24px; padding: 26px; background: #fff; margin-top: 24px; }
+.sejour-overview .sejour-eyebrow { color: #a54c33; }
+.sejour-page h2 { font-family: 'Playfair Display',Georgia,serif; font-size: clamp(25px,3vw,36px); font-weight: 500; line-height: 1.2; margin: 10px 0 16px; overflow-wrap: anywhere; }
+.sejour-overview p:not(.sejour-eyebrow) { color: #68756c; margin: 8px 0; display: flex; gap: 8px; align-items: center; }
+.sejour-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }
+.sejour-stats > div { background: #faf7f2; border: 1px solid #e6d9ca; border-radius: 16px; padding: 16px 13px; min-width: 0; }
+.sejour-stats span { display: block; font-size: 13px; color: #68756c; margin-bottom: 9px; overflow-wrap: anywhere; }
+.sejour-stats strong { font-size: clamp(18px,2.1vw,27px); font-weight: 600; overflow-wrap: anywhere; }
+.sejour-save { color: #68756c; font-size: 13px; line-height: 1.6; margin: 12px 0; }
+.sejour-tabs { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 10px; margin: 24px 0; }
+.sejour-tabs button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 18px 10px; min-height: 94px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 18px; font: inherit; font-size: 14px; cursor: pointer; transition: background .2s,color .2s,transform .2s; overflow-wrap: anywhere; }
+.sejour-tabs button.active { background: #0f3b2e; color: white; border-color: #0f3b2e; }
+.sejour-tabs button:hover { transform: translateY(-2px); }
+.sejour-panel { background: white; padding: 28px; border: 1px solid #e6d9ca; border-radius: 24px; scroll-margin-top: 20px; }
+.sejour-panel > p { line-height: 1.6; color: #68756c; }
+.sejour-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.sejour-page label:not(.sejour-check) { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; min-width: 0; }
+.sejour-wide { grid-column: 1/-1; }
+.sejour-page input:not([type=checkbox]),.sejour-page select,.sejour-page textarea { width: 100%; min-width: 0; min-height: 46px; border: 1px solid #e6d9ca; border-radius: 12px; background: white; color: #0f3b2e; padding: 11px 13px; font: inherit; }
+.sejour-page textarea { resize: vertical; }
+.sejour-ai { display: flex; align-items: flex-start; gap: 14px; background: #f5e9dd; padding: 20px; border-radius: 16px; margin-top: 24px; }
+.sejour-ai svg { flex-shrink: 0; }
+.sejour-ai p { margin: 7px 0 0; font-size: 14px; line-height: 1.6; }
+.sejour-progress { height: 9px; border-radius: 20px; background: #f5e9dd; overflow: hidden; }
+.sejour-progress span { height: 100%; display: block; background: #0f3b2e; transition: width .25s ease; }
+.sejour-list { display: grid; gap: 9px; margin-top: 15px; }
+.sejour-check { display: flex; align-items: center; gap: 12px; border: 1px solid #e6d9ca; border-radius: 12px; padding: 14px; cursor: pointer; }
+.sejour-check input { accent-color: #0f3b2e; width: 18px; height: 18px; flex-shrink: 0; }
+.sejour-check input:checked + span { text-decoration: line-through; color: #68756c; }
+.sejour-budget-stats { margin: 20px 0; }
+.sejour-add { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 18px 0; }
+.sejour-add label { flex: 1 1 145px; }
+.sejour-action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #0f3b2e; color: white; border: 0; border-radius: 12px; min-height: 46px; padding: 12px 18px; font: inherit; font-size: 14px; cursor: pointer; }
+.sejour-action:disabled { opacity: .5; cursor: not-allowed; }
+.sejour-item { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid #e6d9ca; border-radius: 12px; overflow-wrap: anywhere; }
+.sejour-item span { flex: 1; min-width: 0; }
+.sejour-item strong { font-size: 14px; }
+.sejour-delete { padding: 6px; border: 0; background: none; color: #a54c33; cursor: pointer; }
+.sejour-day { margin: 22px 0; }
+.sejour-day h3 { font-family: 'Playfair Display',Georgia,serif; font-weight: 500; font-size: 22px; text-transform: none; }
+.sejour-day .sejour-item { margin-bottom: 8px; }
+.sejour-empty { background: #faf7f2; padding: 22px; text-align: center; border-radius: 14px; }
+.sejour-page .sejour-error { color: #a1352b; }
+.sejour-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.sejour-links a { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #e6d9ca; padding: 12px 16px; border-radius: 12px; text-decoration: none; color: #0f3b2e; }
+.sejour-shortcuts { margin-top: 30px; }
+.sejour-shortcuts > div { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.sejour-shortcuts button { display: flex; align-items: center; gap: 10px; text-align: left; background: white; border: 1px solid #e6d9ca; color: #0f3b2e; padding: 18px; border-radius: 16px; cursor: pointer; font: inherit; }
+.sejour-shortcuts button span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.sejour-shortcuts svg { flex-shrink: 0; }
+.sejour-page :is(button,input,select,textarea,a):focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+@media (max-width: 950px) { .sejour-overview { grid-template-columns: 1fr; } .sejour-tabs { grid-template-columns: repeat(3,minmax(0,1fr)); } .sejour-shortcuts > div { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) { .sejour-page { padding: 16px 5% 50px; } .sejour-hero { min-height: 290px; padding: 28px 22px; } .sejour-panel,.sejour-overview { padding: 18px; } .sejour-fields { grid-template-columns: 1fr; } .sejour-stats > div { padding: 12px 9px; } .sejour-tabs { gap: 8px; } .sejour-tabs button { min-height: 90px; font-size: 12px; padding: 10px 6px; } .sejour-shortcuts button { padding: 12px; font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) { .sejour-page * { transition: none !important; scroll-behavior: auto !important; } .sejour-tabs button:hover { transform: none; } }
+@media print { .app:has(.sejour-page) > .navbar,.app:has(.sejour-page) > .footer,.sejour-hero,.sejour-tabs,.sejour-save,.sejour-shortcuts,.sejour-add,.sejour-delete,.sejour-print { display: none !important; } .sejour-page { max-width: none; padding: 0; color: #0f3b2e; } .sejour-overview,.sejour-panel { border: 0; padding: 0; margin: 0 0 20px; } .sejour-overview .sejour-stats { display: none; } .sejour-item { break-inside: avoid; } .sejour-day h3 { break-after: avoid; } }

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "culture",
+    "icone": "Landmark",
+    "fr": "Culture & visites",
+    "en": "Culture & sightseeing",
+    "es": "Cultura y visitas",
+    "nl": "Cultuur en bezienswaardigheden",
+    "de": "Kultur & Besichtigungen",
+    "description": {
+      "fr": "Médina, musées et patrimoine.",
+      "en": "Medina, museums and heritage.",
+      "es": "Medina, museos y patrimonio.",
+      "nl": "Medina, musea en erfgoed.",
+      "de": "Medina, Museen und Kulturerbe."
+    }
+  },
+  {
+    "id": "nature",
+    "icone": "Trees",
+    "fr": "Nature & balades",
+    "en": "Nature & walks",
+    "es": "Naturaleza y paseos",
+    "nl": "Natuur en wandelingen",
+    "de": "Natur & Spaziergänge",
+    "description": {
+      "fr": "Parcs, panoramas et sentiers.",
+      "en": "Parks, viewpoints and trails.",
+      "es": "Parques, miradores y senderos.",
+      "nl": "Parken, uitzichtpunten en paden.",
+      "de": "Parks, Aussichtspunkte und Wege."
+    }
+  },
+  {
+    "id": "aventure",
+    "icone": "Compass",
+    "fr": "Quad & aventure",
+    "en": "Quad biking & adventure",
+    "es": "Quads y aventura",
+    "nl": "Quadrijden en avontuur",
+    "de": "Quad & Abenteuer",
+    "description": {
+      "fr": "Sorties et prestataires à découvrir.",
+      "en": "Outings and providers to discover.",
+      "es": "Salidas y proveedores por descubrir.",
+      "nl": "Uitstapjes en aanbieders ontdekken.",
+      "de": "Ausflüge und Anbieter entdecken."
+    }
+  },
+  {
+    "id": "nautique",
+    "icone": "Waves",
+    "fr": "Jet-ski & sorties en mer",
+    "en": "Jet ski & boat trips",
+    "es": "Motos acuáticas y paseos en barco",
+    "nl": "Jetski en boottochten",
+    "de": "Jetski & Bootsausflüge",
+    "description": {
+      "fr": "Activités nautiques et excursions en bateau.",
+      "en": "Water activities and boat trips.",
+      "es": "Actividades acuáticas y paseos en barco.",
+      "nl": "Wateractiviteiten en boottochten.",
+      "de": "Wassersport und Bootsausflüge."
+    }
+  },
+  {
+    "id": "famille",
+    "icone": "Ticket",
+    "fr": "Loisirs en famille",
+    "en": "Family entertainment",
+    "es": "Ocio familiar",
+    "nl": "Gezinsuitjes",
+    "de": "Familienfreizeit",
+    "description": {
+      "fr": "Parcs de loisirs et activités pour enfants.",
+      "en": "Leisure parks and children’s activities.",
+      "es": "Parques de ocio y actividades infantiles.",
+      "nl": "Recreatieparken en kinderactiviteiten.",
+      "de": "Freizeitparks und Kinderaktivitäten."
+    }
+  },
+  {
+    "id": "excursions",
+    "icone": "Map",
+    "fr": "Excursions & circuits",
+    "en": "Excursions & tours",
+    "es": "Excursiones y rutas",
+    "nl": "Excursies en tours",
+    "de": "Ausflüge & Touren",
+    "description": {
+      "fr": "Découvertes à Tanger et aux alentours.",
+      "en": "Explore Tangier and its surroundings.",
+      "es": "Descubre Tánger y sus alrededores.",
+      "nl": "Ontdek Tanger en omgeving.",
+      "de": "Entdecke Tanger und Umgebung."
+    }
+  }
+]

@@ -1,0 +1,37 @@
+.planificateur { color:#0f3b2e; }
+.sejour-tabs {grid-template-columns:repeat(7,minmax(0,1fr));}
+.plan-question {max-width:760px;margin:0 auto;padding:10px 0 16px;animation:plan-in .25s ease both;}
+.plan-top,.plan-nav,.plan-result-head,.plan-dayhead,.plan-share {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.plan-top,.plan-kicker {font-size:12px;letter-spacing:.13em;color:#a54c33;font-weight:600;}
+.plan-progress {height:6px;border-radius:20px;background:#f5e9dd;overflow:hidden;margin:12px 0 26px;}
+.plan-progress span {display:block;height:100%;background:#0f3b2e;transition:width .25s ease;}
+.planificateur h3 {font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3vw,36px);font-weight:500;margin:12px 0 18px;}
+.plan-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:24px;}
+.plan-options button,.plan-weather button,.plan-days button,.plan-secondary,.plan-edit button,.plan-liens button,.plan-liens a {border:1px solid #e6d9ca;background:#fff;color:#0f3b2e;border-radius:14px;padding:12px 16px;font:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;}
+.plan-options button {min-height:62px;text-align:left;justify-content:flex-start;transition:background .18s ease,transform .18s ease;}
+.plan-options button:hover {transform:translateY(-2px);border-color:#c8b08a;}
+.planificateur button[aria-pressed=true] {background:#0f3b2e;color:white;border-color:#0f3b2e;}
+.plan-weather,.plan-days,.plan-liens,.plan-edit {display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+.plan-weather button,.plan-days button {border-radius:100px;padding:9px 13px;font-size:14px;}
+.plan-nav {margin-top:24px;}.plan-secondary:disabled,.plan-edit button:disabled {opacity:.35;cursor:not-allowed;}
+.plan-label {font-size:14px;margin:20px 0 10px;}.plan-note {font-size:13px;color:#68756c;line-height:1.55;}
+.plan-result-head {border-bottom:1px solid #e6d9ca;padding-bottom:15px;margin-bottom:20px;}
+.plan-result-head p {margin:8px 0;}.plan-days {margin:20px 0;}.plan-dayhead {align-items:center;justify-content:flex-start;}.plan-dayhead h3,.plan-dayhead>.plan-note {flex-basis:100%;}
+.plan-timeline {margin:20px 0;display:grid;gap:12px;}.plan-stop {display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;}.plan-stop time {font-weight:600;font-size:15px;padding-top:18px;}.plan-stop-content {padding:18px;border:1px solid #e6d9ca;border-radius:18px;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;}.plan-stop-content>img {max-height:140px;width:100%;object-fit:cover;border-radius:10px;}.plan-stop-content h4 {font-size:20px;margin:5px 0 8px;}.plan-stop-content small {color:#a54c33;}.plan-stop-content p {margin:5px 0;overflow-wrap:anywhere;}
+.plan-liens {margin-top:12px;}.plan-liens button,.plan-liens a,.plan-edit button {font-size:13px;padding:8px 10px;text-decoration:none;border-radius:9px;}.plan-edit select {flex:1;min-width:120px;max-width:300px;}.plan-edit {border-top:1px solid #f0e7dc;padding-top:12px;}.plan-b {display:flex;gap:12px;align-items:flex-start;background:#f5e9dd;border-radius:16px;padding:18px;}.plan-b svg {flex-shrink:0;}.plan-b p {margin:8px 0;}.plan-share {justify-content:flex-start;margin:22px 0;}.plan-share a {text-decoration:none;}.plan-print-all {display:none;}
+@keyframes plan-in {from {opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:950px){.sejour-tabs{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:600px){.plan-options{grid-template-columns:1fr;}.plan-stop{grid-template-columns:47px minmax(0,1fr);gap:8px;}.plan-stop-content{padding:12px;}.plan-stop time{font-size:13px;}.plan-options button{min-height:49px;}.plan-share>*{flex:1 1 140px;}.plan-result-head h3{margin-bottom:5px;}}
+@media(prefers-reduced-motion:reduce){.plan-question{animation:none;}.plan-progress span,.plan-options button{transition:none;}.plan-options button:hover{transform:none;}}
+@media print{.planificateur>*:not(.plan-print-all){display:none!important;}.plan-print-all{display:block;}.plan-print-all section{break-inside:avoid;}}
+
+/* Prévisions réelles : indépendantes de la bannière du séjour. */
+.plan-meteo-live { width:100%; margin:18px 0; padding:20px; border:1px solid #e6d9ca; border-radius:18px; background:#faf7f2; }
+.plan-meteo-title,.plan-meteo-info,.plan-meteo-mesures { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.plan-meteo-title { justify-content:space-between; font-weight:600; }
+.plan-meteo-title button { font-size:12px; padding:8px 12px; }
+.plan-meteo-info { margin:12px 0; }
+.plan-meteo-info strong { font-family:'Playfair Display',Georgia,serif; font-size:32px; font-weight:500; }
+.plan-meteo-mesures { font-size:14px; margin-bottom:16px; }
+.plan-meteo-live a { color:inherit; }
+.plan-dayhead>.plan-meteo-live { flex-basis:100%; }

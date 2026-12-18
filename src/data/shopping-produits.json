@@ -1,0 +1,93 @@
+{
+  "mode": {
+    "fr": "Mode & vêtements",
+    "en": "Fashion & clothing",
+    "es": "Moda y ropa",
+    "nl": "Mode en kleding",
+    "de": "Mode und Kleidung"
+  },
+  "alimentaire": {
+    "fr": "Alimentation",
+    "en": "Food",
+    "es": "Alimentación",
+    "nl": "Voeding",
+    "de": "Lebensmittel"
+  },
+  "frais": {
+    "fr": "Fruits & légumes",
+    "en": "Fruit & vegetables",
+    "es": "Frutas y verduras",
+    "nl": "Fruit en groenten",
+    "de": "Obst und Gemüse"
+  },
+  "poisson": {
+    "fr": "Poisson",
+    "en": "Fish",
+    "es": "Pescado",
+    "nl": "Vis",
+    "de": "Fisch"
+  },
+  "viande": {
+    "fr": "Viande",
+    "en": "Meat",
+    "es": "Carne",
+    "nl": "Vlees",
+    "de": "Fleisch"
+  },
+  "epices": {
+    "fr": "Épices",
+    "en": "Spices",
+    "es": "Especias",
+    "nl": "Specerijen",
+    "de": "Gewürze"
+  },
+  "artisanat": {
+    "fr": "Artisanat",
+    "en": "Crafts",
+    "es": "Artesanía",
+    "nl": "Ambachten",
+    "de": "Handwerk"
+  },
+  "textile": {
+    "fr": "Textile",
+    "en": "Textiles",
+    "es": "Textiles",
+    "nl": "Textiel",
+    "de": "Textilien"
+  },
+  "bijoux": {
+    "fr": "Bijoux",
+    "en": "Jewellery",
+    "es": "Joyas",
+    "nl": "Sieraden",
+    "de": "Schmuck"
+  },
+  "maison": {
+    "fr": "Maison & décoration",
+    "en": "Home & decor",
+    "es": "Hogar y decoración",
+    "nl": "Huis en decoratie",
+    "de": "Wohnen und Deko"
+  },
+  "electronique": {
+    "fr": "Électronique",
+    "en": "Electronics",
+    "es": "Electrónica",
+    "nl": "Elektronica",
+    "de": "Elektronik"
+  },
+  "loisirs": {
+    "fr": "Loisirs",
+    "en": "Leisure",
+    "es": "Ocio",
+    "nl": "Vrije tijd",
+    "de": "Freizeit"
+  },
+  "restauration": {
+    "fr": "Restauration",
+    "en": "Dining",
+    "es": "Restauración",
+    "nl": "Horeca",
+    "de": "Gastronomie"
+  }
+}

@@ -1,0 +1,70 @@
+.education-page { max-width: 1500px; margin: auto; padding: 20px 6% 75px; color: #0f3b2e; }
+.education-page * { box-sizing: border-box; }
+.education-hero { background: linear-gradient(115deg, #0f3b2e, #38614e); color: #fff; border-radius: 28px; min-height: 340px; padding: 38px 6%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.education-retour, .education-back { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.education-retour { color: white; margin-bottom: 24px; font-size: 14px; }
+.education-eyebrow { color: #efb29b; font-size: 12px; font-weight: 600; letter-spacing: .18em; margin: 0; }
+.education-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(35px, 5vw, 68px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.education-hero p:last-child { color: white; line-height: 1.6; margin-bottom: 0; }
+.education-section { margin-top: 32px; }
+.education-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.education-heading h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3vw, 40px); font-weight: 500; margin: 8px 0 20px; color: #0f3b2e; }
+.education-heading span { font-size: 13px; color: #68756c; }
+.education-search { display: flex; align-items: center; gap: 12px; border: 1px solid #e6d9ca; border-radius: 14px; padding: 14px 18px; background: white; max-width: 640px; }
+.education-search input { font: inherit; color: #0f3b2e; background: transparent; border: none; outline: none; width: 100%; min-width: 0; }
+.education-search:focus-within { outline: 2px solid #0f3b2e; }
+.education-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 30px; }
+.education-filtres button { padding: 10px 17px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 100px; font: inherit; font-size: 14px; cursor: pointer; transition: background .2s, color .2s; }
+.education-filtres button.active { background: #0f3b2e; color: white; border-color: #0f3b2e; }
+.education-groupe { margin: 24px 0 36px; }
+.education-groupe > h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 26px; margin: 0 0 16px; }
+.education-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.education-activite { display: flex; flex-direction: column; position: relative; align-items: flex-start; gap: 16px; min-height: 136px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 20px; padding: 20px; font: inherit; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.education-activite:hover { transform: translateY(-4px); box-shadow: 0 12px 24px #0f3b2e12; border-color: #c8b08a; }
+.education-icon { display: flex; align-items: center; justify-content: center; background: #f5e9dd; width: 52px; height: 52px; border-radius: 13px; }
+.education-activite strong { font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.education-fleche { position: absolute; top: 22px; right: 20px; color: #68756c; }
+.education-back { margin-bottom: 16px; color: #0f3b2e; }
+.education-empty { background: white; border: 1px solid #e6d9ca; border-radius: 20px; text-align: center; padding: 40px 18px; }
+.education-empty h3 { font-size: 18px; font-weight: 600; }
+.education-empty p { color: #68756c; line-height: 1.6; }
+.education-fiches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.education-fiche { background: white; border: 1px solid #e6d9ca; border-radius: 20px; overflow: hidden; min-width: 0; }
+.education-photo { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.education-fiche-content { padding: 22px; }
+.education-fiche h3 { margin: 0 0 12px; font-size: 20px; }
+.education-status, .education-address { display: flex; align-items: center; gap: 6px; color: #68756c; font-size: 14px; }
+.education-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.education-actions a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid #e6d9ca; border-radius: 12px; text-decoration: none; color: #0f3b2e; font-size: 14px; }
+.education-page button:focus-visible, .education-page a:focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+@media (max-width: 950px) { .education-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .education-fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .education-page { padding: 16px 5% 50px; } .education-hero { min-height: 290px; padding: 28px 22px; } .education-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .education-activite { padding: 15px; min-height: 132px; font-size: 14px; } .education-fleche { top: 16px; right: 14px; } .education-fiches { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .education-page * { transition: none !important; } .education-activite:hover { transform: none; } }
+
+
+/* Apparition douce à l’ouverture de la rubrique. */
+.education-section { animation: education-apparition .28s ease both; }
+@keyframes education-apparition { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .education-section { animation: none; } }
+
+.education-activite { min-height: 184px; gap: 12px; }
+.education-activite p { color: #68756c; font-size: 14px; line-height: 1.5; margin: 0; }
+.education-section > .education-search { margin-bottom: 20px; }
+.education-fiche-content p { line-height: 1.6; overflow-wrap: anywhere; }
+.education-fiche-content strong { display: block; margin-top: 12px; }
+@media (max-width: 600px) { .education-activite { min-height: 176px; } .education-activite p { font-size: 12px; } }
+
+/* Bannière Éducation : photo originale et dégradé JINA. */
+.education-page .education-hero {
+  background-image: linear-gradient(90deg, rgba(15,59,46,.97) 0%, rgba(15,59,46,.75) 35%, rgba(15,59,46,.15) 70%, transparent 100%), url('/images/education-tanger.jpg');
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+}
+.education-hero h1, .education-hero p:last-child { color: #fff; }
+@media (max-width: 600px) {
+  .education-page .education-hero {
+    background-position: 70% center;
+    background-image: linear-gradient(90deg, rgba(15,59,46,.95), rgba(15,59,46,.43)), url('/images/education-tanger.jpg');
+  }
+}

@@ -1,0 +1,72 @@
+.activites-page { max-width: 1500px; margin: auto; padding: 20px 6% 75px; color: #0f3b2e; }
+.activites-page * { box-sizing: border-box; }
+.activites-hero { background: linear-gradient(115deg, #0f3b2e, #38614e); color: #fff; border-radius: 28px; min-height: 340px; padding: 38px 6%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.activites-retour, .activites-back { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.activites-retour { color: white; margin-bottom: 24px; font-size: 14px; }
+.activites-eyebrow { color: #efb29b; font-size: 12px; font-weight: 600; letter-spacing: .18em; margin: 0; }
+.activites-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(35px, 5vw, 68px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.activites-hero p:last-child { color: white; line-height: 1.6; margin-bottom: 0; }
+.activites-section { margin-top: 32px; }
+.activites-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.activites-heading h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3vw, 40px); font-weight: 500; margin: 8px 0 20px; color: #0f3b2e; }
+.activites-heading span { font-size: 13px; color: #68756c; }
+.activites-search { display: flex; align-items: center; gap: 12px; border: 1px solid #e6d9ca; border-radius: 14px; padding: 14px 18px; background: white; max-width: 640px; }
+.activites-search input { font: inherit; color: #0f3b2e; background: transparent; border: none; outline: none; width: 100%; min-width: 0; }
+.activites-search:focus-within { outline: 2px solid #0f3b2e; }
+.activites-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 30px; }
+.activites-filtres button { padding: 10px 17px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 100px; font: inherit; font-size: 14px; cursor: pointer; transition: background .2s, color .2s; }
+.activites-filtres button.active { background: #0f3b2e; color: white; border-color: #0f3b2e; }
+.activites-groupe { margin: 24px 0 36px; }
+.activites-groupe > h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 26px; margin: 0 0 16px; }
+.activites-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.activites-activite { display: flex; flex-direction: column; position: relative; align-items: flex-start; gap: 16px; min-height: 136px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 20px; padding: 20px; font: inherit; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.activites-activite:hover { transform: translateY(-4px); box-shadow: 0 12px 24px #0f3b2e12; border-color: #c8b08a; }
+.activites-icon { display: flex; align-items: center; justify-content: center; background: #f5e9dd; width: 52px; height: 52px; border-radius: 13px; }
+.activites-activite strong { font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.activites-fleche { position: absolute; top: 22px; right: 20px; color: #68756c; }
+.activites-back { margin-bottom: 16px; color: #0f3b2e; }
+.activites-empty { background: white; border: 1px solid #e6d9ca; border-radius: 20px; text-align: center; padding: 40px 18px; }
+.activites-empty h3 { font-size: 18px; font-weight: 600; }
+.activites-empty p { color: #68756c; line-height: 1.6; }
+.activites-fiches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.activites-fiche { background: white; border: 1px solid #e6d9ca; border-radius: 20px; overflow: hidden; min-width: 0; }
+.activites-photo { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.activites-fiche-content { padding: 22px; }
+.activites-fiche h3 { margin: 0 0 12px; font-size: 20px; }
+.activites-status, .activites-address { display: flex; align-items: center; gap: 6px; color: #68756c; font-size: 14px; }
+.activites-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.activites-actions a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid #e6d9ca; border-radius: 12px; text-decoration: none; color: #0f3b2e; font-size: 14px; }
+.activites-page button:focus-visible, .activites-page a:focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+@media (max-width: 950px) { .activites-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .activites-fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .activites-page { padding: 16px 5% 50px; } .activites-hero { min-height: 290px; padding: 28px 22px; } .activites-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .activites-activite { padding: 15px; min-height: 132px; font-size: 14px; } .activites-fleche { top: 16px; right: 14px; } .activites-fiches { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .activites-page * { transition: none !important; } .activites-activite:hover { transform: none; } }
+
+
+/* Apparition douce à l’ouverture de la rubrique. */
+.activites-section { animation: activites-apparition .28s ease both; }
+@keyframes activites-apparition { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .activites-section { animation: none; } }
+
+.activites-activite { min-height: 184px; gap: 12px; }
+.activites-activite p { color: #68756c; font-size: 14px; line-height: 1.5; margin: 0; }
+.activites-section > .activites-search { margin-bottom: 20px; }
+.activites-fiche-content p { line-height: 1.6; overflow-wrap: anywhere; }
+.activites-fiche-content strong { display: block; margin-top: 12px; }
+@media (max-width: 600px) { .activites-activite { min-height: 176px; } .activites-activite p { font-size: 12px; } }
+
+
+/* Bannière JINA : photo et dégradé vert forêt. */
+.activites-page .activites-hero {
+  background-image: linear-gradient(90deg, rgba(15,59,46,.97) 0%, rgba(15,59,46,.78) 35%, rgba(15,59,46,.28) 72%, rgba(15,59,46,.08) 100%), url('/images/activites-tanger.jpg');
+  background-size: cover;
+  background-position: center 57%;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+.activites-hero h1, .activites-hero .activites-retour, .activites-hero p:last-child { color: #fff; }
+@media (max-width: 600px) {
+  .activites-page .activites-hero {
+    background-position: 70% center;
+    background-image: linear-gradient(90deg, rgba(15,59,46,.94), rgba(15,59,46,.52)), url('/images/activites-tanger.jpg');
+  }
+}

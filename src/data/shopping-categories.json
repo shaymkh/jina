@@ -1,0 +1,50 @@
+[
+  {
+    "id": "malls",
+    "icone": "ShoppingBag",
+    "fr": "Centres commerciaux",
+    "en": "Shopping malls",
+    "es": "Centros comerciales",
+    "nl": "Winkelcentra",
+    "de": "Einkaufszentren",
+    "description": {
+      "fr": "Enseignes, boutiques et loisirs.",
+      "en": "Brands, shops and leisure.",
+      "es": "Marcas, tiendas y ocio.",
+      "nl": "Merken, winkels en vrije tijd.",
+      "de": "Marken, Geschäfte und Freizeit."
+    }
+  },
+  {
+    "id": "alimentaires",
+    "icone": "ShoppingBasket",
+    "fr": "Marchés alimentaires",
+    "en": "Food markets",
+    "es": "Mercados de alimentación",
+    "nl": "Voedselmarkten",
+    "de": "Lebensmittelmärkte",
+    "description": {
+      "fr": "Fruits, légumes, poissons et produits frais.",
+      "en": "Fruit, vegetables, fish and fresh produce.",
+      "es": "Frutas, verduras, pescado y productos frescos.",
+      "nl": "Fruit, groenten, vis en verse producten.",
+      "de": "Obst, Gemüse, Fisch und frische Waren."
+    }
+  },
+  {
+    "id": "souks",
+    "icone": "Store",
+    "fr": "Souks & marchés populaires",
+    "en": "Souks & local markets",
+    "es": "Zocos y mercados populares",
+    "nl": "Soeks en lokale markten",
+    "de": "Souks und lokale Märkte",
+    "description": {
+      "fr": "Artisanat, textile, commerces et bonnes adresses.",
+      "en": "Crafts, textiles, shops and local finds.",
+      "es": "Artesanía, textiles, tiendas y compras.",
+      "nl": "Ambachten, textiel, winkels en lokale vondsten.",
+      "de": "Handwerk, Textilien, Läden und lokale Angebote."
+    }
+  }
+]

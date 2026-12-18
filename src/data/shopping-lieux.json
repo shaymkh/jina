@@ -1,0 +1,239 @@
+[
+  {
+    "id": "tanger-city-mall",
+    "nom": "Tanger City Mall",
+    "categorie": "malls",
+    "ville": "Tanger",
+    "adresse": "Place du Maghreb Arabe, Tanger",
+    "produits": [
+      "mode",
+      "restauration",
+      "loisirs"
+    ],
+    "site_web": "https://www.tangercitymall.ma/fr/shops",
+    "source": "https://www.tangercitymall.ma/fr/about",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "socco-alto",
+    "nom": "Socco Alto",
+    "categorie": "malls",
+    "ville": "Tanger",
+    "adresse": "Route California, Tanger",
+    "produits": [
+      "mode",
+      "bijoux",
+      "restauration"
+    ],
+    "site_web": "https://www.soccoalto.com/fr",
+    "source": "https://www.soccoalto.com/fr/contact",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "ibn-batouta",
+    "nom": "Ibn Batouta Mall",
+    "categorie": "malls",
+    "ville": "Tanger",
+    "adresse": "Tanger",
+    "produits": [
+      "mode",
+      "alimentaire",
+      "restauration",
+      "loisirs"
+    ],
+    "site_web": "https://ibnbatoutamall.ma/",
+    "source": "https://fr.tanger.ma/sites/ibn-batouta-mall/",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "marche-central",
+    "nom": "Marché central",
+    "categorie": "alimentaires",
+    "ville": "Tanger",
+    "adresse": "Grand Socco, Tanger",
+    "produits": [
+      "frais",
+      "poisson",
+      "viande",
+      "epices"
+    ],
+    "site_web": null,
+    "source": "https://www.barcelo.com/guia-turismo/fr/maroc/tanger/a-voir-et-a-faire/shopping-tanger/",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "beni-makada",
+    "nom": "Marché de Béni Makada",
+    "categorie": "alimentaires",
+    "ville": "Tanger",
+    "adresse": "Béni Makada, Tanger",
+    "produits": [
+      "frais",
+      "poisson",
+      "viande",
+      "alimentaire"
+    ],
+    "site_web": null,
+    "source": "https://www.apdn.ma/index.php?Itemid=177&catid=49%3Aactivites-royales&id=301%3Asm-le-roi-inaugure-a-tanger-la-premiere-tranche-du-marche-de-proximite-beni-makada-&lang=fr&option=com_content&view=article",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "dradeb",
+    "nom": "Souk Dradeb",
+    "categorie": "alimentaires",
+    "ville": "Tanger",
+    "adresse": "Rocade Dradeb, Tanger",
+    "produits": [],
+    "site_web": null,
+    "source": "https://ladepeche24.com/marche-de-dradeb-un-espace-a-couper-lappetit/",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "souani",
+    "nom": "Marché Souani",
+    "categorie": "alimentaires",
+    "ville": "Tanger",
+    "adresse": "Souani, Tanger",
+    "produits": [],
+    "site_web": null,
+    "source": "https://ladepeche24.com/marche-de-dradeb-un-espace-a-couper-lappetit/",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "msallah",
+    "nom": "Marché Msallah",
+    "categorie": "alimentaires",
+    "ville": "Tanger",
+    "adresse": "Msallah, Tanger",
+    "produits": [],
+    "site_web": null,
+    "source": "https://ladepeche24.com/marche-de-dradeb-un-espace-a-couper-lappetit/",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "casabarata",
+    "nom": "Souk Casabarata",
+    "categorie": "souks",
+    "ville": "Tanger",
+    "adresse": "Casabarata, Tanger",
+    "produits": [
+      "mode",
+      "electronique",
+      "maison",
+      "alimentaire"
+    ],
+    "site_web": "https://casabaratamarket.com/fr/about",
+    "source": "https://casabaratamarket.com/fr/about",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "grand-socco",
+    "nom": "Grand Socco",
+    "categorie": "souks",
+    "ville": "Tanger",
+    "adresse": "Place du 9 Avril 1947, Tanger",
+    "produits": [
+      "alimentaire",
+      "artisanat"
+    ],
+    "site_web": null,
+    "source": "https://www.visitmorocco.com/fr/voyage/tanger/shopping",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "petit-socco",
+    "nom": "Petit Socco (Souk Dakhel)",
+    "categorie": "souks",
+    "ville": "Tanger",
+    "adresse": "Médina, Tanger",
+    "produits": [],
+    "site_web": null,
+    "source": "https://www.visitmorocco.com/fr/voyage/tanger/shopping",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "siaghine",
+    "nom": "Rue Siaghine – souk des bijoutiers",
+    "categorie": "souks",
+    "ville": "Tanger",
+    "adresse": "Médina, Tanger",
+    "produits": [
+      "bijoux"
+    ],
+    "site_web": null,
+    "source": "https://discover-tanger.com/shopping/souks",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null
+  },
+  {
+    "id": "fondouk-chejra",
+    "nom": "Fondouk Chejra – tisserands",
+    "categorie": "souks",
+    "ville": "Tanger",
+    "adresse": "Près du Grand Socco, Tanger",
+    "produits": [
+      "textile"
+    ],
+    "site_web": null,
+    "source": "https://www.petitfute.com/v46094-tanger/c1168-shopping-mode-cadeaux/c1096-mode-habillement/c638-tissu-mercerie-laine/1972669-fondouk-chejra.html",
+    "image": null,
+    "telephone": null,
+    "horaires": null,
+    "verifie_par_jina": false,
+    "plan": null,
+    "note": {
+      "fr": "Lieu historique : réouverture et emplacement actuel des tisserands à confirmer.",
+      "en": "Historic site: reopening and current location of weavers to be confirmed.",
+      "es": "Lugar histórico: reapertura y ubicación actual por confirmar.",
+      "nl": "Historische plek: heropening en huidige locatie nog te bevestigen.",
+      "de": "Historischer Ort: Wiedereröffnung und aktueller Standort noch zu bestätigen."
+    }
+  }
+]

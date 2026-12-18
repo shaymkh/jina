@@ -55,3 +55,52 @@
 .prix-page button:focus-visible, .prix-page select:focus-visible, .prix-page summary:focus-visible {outline: 2px solid #b5623d; outline-offset: 3px;}
 @media (max-width: 850px) {.prix-categories {grid-template-columns: repeat(3,minmax(0,1fr));} .prix-grille {grid-template-columns: 1fr;} .prix-header-icone {width: 92px; height: 92px;} .prix-header-icone svg {width: 50px; height: 50px;}}
 @media (max-width: 480px) {.prix-header-icone {display: none;} .prix-header {padding: 25px 20px;} .prix-categories {gap: 8px;} .prix-categorie {font-size: 11px; min-height: 82px;} .prix-page {padding-left: 4%; padding-right: 4%;} .prix-grille {gap: 16px;}}
+.prix-page .prix-header {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(15, 59, 46, 0.97) 0%,
+      rgba(15, 59, 46, 0.75) 35%,
+      rgba(15, 59, 46, 0.15) 70%,
+      transparent 100%
+    ),
+    url('/images/prix-mre-tanger.jpg');
+
+  background-size: cover;
+  background-position: center 50%;
+  background-repeat: no-repeat;
+  min-height: 340px;
+  color: white;
+}
+
+.prix-header h1 {
+  color: #ffffff;
+}
+
+.prix-header p:not(.eyebrow) {
+  color: #ffffff;
+}
+
+.prix-header .eyebrow {
+  color: #efb29b;
+}
+
+.prix-header-icone {
+  display: none;
+}
+
+/* Adaptation sur téléphone */
+
+@media (max-width: 600px) {
+  .prix-page .prix-header {
+    min-height: 290px;
+    background-position: 75% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(15, 59, 46, 0.95),
+        rgba(15, 59, 46, 0.35)
+      ),
+      url('/images/prix-mre-tanger.jpg');
+  }
+}

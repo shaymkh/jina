@@ -1,0 +1,68 @@
+.annuaire-page { max-width: 1500px; margin: auto; padding: 20px 6% 75px; color: #0f3b2e; }
+.annuaire-page * { box-sizing: border-box; }
+.annuaire-hero { background: linear-gradient(115deg, #0f3b2e, #38614e); color: #fff; border-radius: 28px; min-height: 340px; padding: 38px 6%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.annuaire-retour, .annuaire-back { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.annuaire-retour { color: white; margin-bottom: 24px; font-size: 14px; }
+.annuaire-eyebrow { color: #efb29b; font-size: 12px; font-weight: 600; letter-spacing: .18em; margin: 0; }
+.annuaire-hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(35px, 5vw, 68px); font-weight: 500; line-height: 1.15; color: white; margin: 12px 0; }
+.annuaire-hero p:last-child { color: white; line-height: 1.6; margin-bottom: 0; }
+.annuaire-section { margin-top: 32px; }
+.annuaire-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.annuaire-heading h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3vw, 40px); font-weight: 500; margin: 8px 0 20px; color: #0f3b2e; }
+.annuaire-heading span { font-size: 13px; color: #68756c; }
+.annuaire-search { display: flex; align-items: center; gap: 12px; border: 1px solid #e6d9ca; border-radius: 14px; padding: 14px 18px; background: white; max-width: 640px; }
+.annuaire-search input { font: inherit; color: #0f3b2e; background: transparent; border: none; outline: none; width: 100%; min-width: 0; }
+.annuaire-search:focus-within { outline: 2px solid #0f3b2e; }
+.annuaire-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 30px; }
+.annuaire-filtres button { padding: 10px 17px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 100px; font: inherit; font-size: 14px; cursor: pointer; transition: background .2s, color .2s; }
+.annuaire-filtres button.active { background: #0f3b2e; color: white; border-color: #0f3b2e; }
+.annuaire-groupe { margin: 24px 0 36px; }
+.annuaire-groupe > h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-size: 26px; margin: 0 0 16px; }
+.annuaire-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.annuaire-metier { display: flex; flex-direction: column; position: relative; align-items: flex-start; gap: 16px; min-height: 136px; background: white; color: #0f3b2e; border: 1px solid #e6d9ca; border-radius: 20px; padding: 20px; font: inherit; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.annuaire-metier:hover { transform: translateY(-4px); box-shadow: 0 12px 24px #0f3b2e12; border-color: #c8b08a; }
+.annuaire-icon { display: flex; align-items: center; justify-content: center; background: #f5e9dd; width: 52px; height: 52px; border-radius: 13px; }
+.annuaire-metier strong { font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.annuaire-fleche { position: absolute; top: 22px; right: 20px; color: #68756c; }
+.annuaire-back { margin-bottom: 16px; color: #0f3b2e; }
+.annuaire-empty { background: white; border: 1px solid #e6d9ca; border-radius: 20px; text-align: center; padding: 40px 18px; }
+.annuaire-empty h3 { font-size: 18px; font-weight: 600; }
+.annuaire-empty p { color: #68756c; line-height: 1.6; }
+.annuaire-fiches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.annuaire-fiche { background: white; border: 1px solid #e6d9ca; border-radius: 20px; overflow: hidden; min-width: 0; }
+.annuaire-photo { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.annuaire-fiche-content { padding: 22px; }
+.annuaire-fiche h3 { margin: 0 0 12px; font-size: 20px; }
+.annuaire-status, .annuaire-address { display: flex; align-items: center; gap: 6px; color: #68756c; font-size: 14px; }
+.annuaire-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.annuaire-actions a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid #e6d9ca; border-radius: 12px; text-decoration: none; color: #0f3b2e; font-size: 14px; }
+.annuaire-page button:focus-visible, .annuaire-page a:focus-visible { outline: 2px solid #d86a4a; outline-offset: 3px; }
+@media (max-width: 950px) { .annuaire-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .annuaire-fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .annuaire-page { padding: 16px 5% 50px; } .annuaire-hero { min-height: 290px; padding: 28px 22px; } .annuaire-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .annuaire-metier { padding: 15px; min-height: 132px; font-size: 14px; } .annuaire-fleche { top: 16px; right: 14px; } .annuaire-fiches { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .annuaire-page * { transition: none !important; } .annuaire-metier:hover { transform: none; } }
+
+/* Bannière photo JINA Annuaire */
+.annuaire-page .annuaire-hero {
+  background-color: #0f3b2e;
+  background-image:
+    linear-gradient(90deg, rgba(15, 59, 46, 0.97) 0%,
+      rgba(15, 59, 46, 0.83) 28%, rgba(15, 59, 46, 0.55) 51%,
+      rgba(15, 59, 46, 0.10) 82%, transparent 100%),
+    url('/images/annuaire-tanger.jpg');
+  background-size: cover;
+  background-position: center 52%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.annuaire-hero h1, .annuaire-hero p:last-child {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+}
+@media (max-width: 600px) {
+  .annuaire-page .annuaire-hero {
+    background-position: 70% center;
+    background-image:
+      linear-gradient(90deg, rgba(15, 59, 46, 0.94),
+        rgba(15, 59, 46, 0.63) 65%, rgba(15, 59, 46, 0.35)),
+      url('/images/annuaire-tanger.jpg');
+  }
+}

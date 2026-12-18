@@ -1,0 +1,98 @@
+[
+  {
+    "id": "concerts",
+    "icone": "Music",
+    "fr": "Concerts & festivals",
+    "en": "Concerts & festivals",
+    "es": "Conciertos y festivales",
+    "nl": "Concerten en festivals",
+    "de": "Konzerte & Festivals",
+    "description": {
+      "fr": "Musique et grands rendez-vous.",
+      "en": "Music and major events.",
+      "es": "Música y grandes eventos.",
+      "nl": "Muziek en grote evenementen.",
+      "de": "Musik und große Veranstaltungen."
+    }
+  },
+  {
+    "id": "culture",
+    "icone": "Palette",
+    "fr": "Culture & expositions",
+    "en": "Culture & exhibitions",
+    "es": "Cultura y exposiciones",
+    "nl": "Cultuur en tentoonstellingen",
+    "de": "Kultur & Ausstellungen",
+    "description": {
+      "fr": "Expositions, théâtre et rencontres.",
+      "en": "Exhibitions, theatre and gatherings.",
+      "es": "Exposiciones, teatro y encuentros.",
+      "nl": "Tentoonstellingen, theater en ontmoetingen.",
+      "de": "Ausstellungen, Theater und Begegnungen."
+    }
+  },
+  {
+    "id": "salons",
+    "icone": "Store",
+    "fr": "Salons & marchés",
+    "en": "Fairs & markets",
+    "es": "Ferias y mercados",
+    "nl": "Beurzen en markten",
+    "de": "Messen & Märkte",
+    "description": {
+      "fr": "Artisanat, salons et marchés temporaires.",
+      "en": "Crafts, fairs and pop-up markets.",
+      "es": "Artesanía, ferias y mercados temporales.",
+      "nl": "Ambacht, beurzen en tijdelijke markten.",
+      "de": "Handwerk, Messen und temporäre Märkte."
+    }
+  },
+  {
+    "id": "famille",
+    "icone": "Ticket",
+    "fr": "Sorties en famille",
+    "en": "Family events",
+    "es": "Eventos familiares",
+    "nl": "Gezinsevenementen",
+    "de": "Familienveranstaltungen",
+    "description": {
+      "fr": "Ateliers et événements pour enfants.",
+      "en": "Workshops and events for children.",
+      "es": "Talleres y eventos infantiles.",
+      "nl": "Workshops en kinderevenementen.",
+      "de": "Workshops und Kinderveranstaltungen."
+    }
+  },
+  {
+    "id": "sport",
+    "icone": "Trophy",
+    "fr": "Événements sportifs",
+    "en": "Sports events",
+    "es": "Eventos deportivos",
+    "nl": "Sportevenementen",
+    "de": "Sportveranstaltungen",
+    "description": {
+      "fr": "Compétitions et rencontres sportives.",
+      "en": "Competitions and sporting events.",
+      "es": "Competiciones y encuentros deportivos.",
+      "nl": "Wedstrijden en sportevenementen.",
+      "de": "Wettkämpfe und Sportveranstaltungen."
+    }
+  },
+  {
+    "id": "soirees",
+    "icone": "Sparkles",
+    "fr": "Soirées & animations",
+    "en": "Evening events",
+    "es": "Veladas y animación",
+    "nl": "Avondactiviteiten",
+    "de": "Abendveranstaltungen",
+    "description": {
+      "fr": "Animations et sorties en soirée.",
+      "en": "Entertainment and evening outings.",
+      "es": "Animación y salidas nocturnas.",
+      "nl": "Entertainment en avonduitjes.",
+      "de": "Unterhaltung und Abendausflüge."
+    }
+  }
+]

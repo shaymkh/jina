@@ -1,0 +1,56 @@
+.property-page{padding:30px 6% 65px;color:#0f3b2e;max-width:1550px;margin:auto}
+.property-page button,.property-page a{font:inherit}
+.property-back{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#0f3b2e;padding:8px 0;margin-bottom:20px;cursor:pointer}
+.property-hero{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:48px clamp(24px,5vw,65px);background:#0f3b2e;color:white;border-radius:26px}
+.property-hero p{font-size:12px;letter-spacing:2px;color:#edb19b;margin:0 0 16px;font-weight:600}
+.property-hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(34px,4.7vw,62px);line-height:1.13;color:white;margin:0 0 16px;font-weight:500}
+.property-hero span{color:#dce5dd;font-size:16px;line-height:1.6}.property-hero-icon{color:#e9b097;flex-shrink:0}
+.property-tabs{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 36px}.property-tabs button,.property-filters button{display:inline-flex;gap:10px;align-items:center;border:1px solid #e4dbce;background:white;color:#0f3b2e;border-radius:12px;padding:15px 20px;cursor:pointer}.property-tabs button.selected,.property-filters button.selected{background:#0f3b2e;color:white;border-color:#0f3b2e}
+.property-list h2,.property-empty h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(25px,3vw,36px);margin:0 0 20px;color:#0f3b2e}
+.property-filters{display:flex;flex-wrap:wrap;gap:9px}.property-filters button{font-size:13px;border-radius:30px;padding:10px 15px}.property-count{font-size:13px;color:#706b63;margin:25px 0 14px}
+.property-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.property-card{background:white;border:1px solid #e6ddd2;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}.property-card:hover{box-shadow:0 12px 30px #0f3b2e0d;transform:translateY(-3px)}
+.property-cover{background:#f5e9dd;color:#0f3b2e;min-height:110px;padding:24px;display:flex;align-items:center;gap:15px}.property-cover h3{margin:0;font:500 25px/1.2 'Playfair Display',Georgia,serif}.property-cover svg{flex-shrink:0;color:#a35b40}
+.property-card-body{padding:23px;display:flex;flex-direction:column;flex:1}.property-location{display:flex;align-items:center;gap:7px;margin:0 0 18px;font-size:13px;color:#706b63}.property-location svg{color:#b95b40}.property-card ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}.property-card li{display:flex;align-items:center;gap:9px;font-size:14px}.property-card li svg{flex-shrink:0}.property-fee{border-top:1px solid #eee6dc;margin-top:auto;padding-top:16px;display:flex;flex-direction:column;gap:4px;min-height:75px}.property-fee small{color:#706b63;font-size:12px}.property-fee strong{font-size:18px}.property-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.property-actions a{display:flex;justify-content:center;align-items:center;gap:8px;flex:1;padding:13px 10px;background:#0f3b2e;color:white;text-decoration:none;border:1px solid #0f3b2e;border-radius:10px;font-size:13px;font-weight:600}.property-actions .property-call{background:white;color:#0f3b2e;flex:0 1 auto}.property-note{color:#706b63;font-size:13px;line-height:1.65;margin-top:25px}.property-empty{padding:38px;border:1px solid #e6ddd2;border-radius:20px;background:white;text-align:center}.property-empty h2{margin-top:16px}.property-page button:focus-visible,.property-page a:focus-visible{outline:3px solid #d86a4a;outline-offset:3px}
+@media(max-width:1050px){.property-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.property-page{padding:20px 4% 45px}.property-grid{grid-template-columns:1fr}.property-hero{padding:28px 22px}.property-hero-icon{display:none}.property-tabs{gap:8px}.property-tabs button{font-size:13px;padding:12px;flex:1;justify-content:center}.property-card-body{padding:20px}.property-hero span{font-size:14px}}
+
+/* Programmes immobiliers */
+.programme-search{display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr));gap:14px;background:white;border:1px solid #e6ddd2;border-radius:20px;padding:20px;align-items:end}
+.programme-search label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:12px;font-weight:600}.programme-search input,.programme-search select{font:inherit;font-weight:400;font-size:14px;width:100%;min-width:0;padding:13px;border:1px solid #e6ddd2;border-radius:10px;background:#faf7f2;color:#0f3b2e;box-sizing:border-box}.programme-search-field div{display:flex;align-items:center;gap:10px;border:1px solid #e6ddd2;border-radius:10px;padding-left:12px;background:#faf7f2}.programme-search-field input{border:0;background:transparent;padding-left:0}.programme-search-field svg{flex-shrink:0}
+.programme-cover{height:150px;position:relative;background:linear-gradient(125deg,#f5e9dd,#e9d8c4);color:#0f3b2e;overflow:hidden}.programme-cover img{width:100%;height:100%;object-fit:cover}.programme-art{height:100%;display:flex;align-items:center;justify-content:center;color:#0f3b2e}.programme-type{position:absolute;top:14px;left:14px;background:#fff;color:#0f3b2e;border-radius:30px;padding:7px 12px;font-size:12px}.programme-promoteur{font-size:12px;color:#786354;margin:0 0 7px}.programme-card h3{font:500 27px/1.2 'Playfair Display',Georgia,serif;margin:0 0 12px}.programme-price{padding:16px 0;border-top:1px solid #eee6dc;border-bottom:1px solid #eee6dc;display:flex;flex-direction:column;gap:5px}.programme-price strong{font-size:23px}.programme-price small,.programme-facts small{color:#706b63;font-size:12px}.programme-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:17px 0}.programme-facts>div{display:flex;align-items:center;gap:8px;font-size:13px}.programme-facts svg{flex-shrink:0;color:#a35b40}.programme-facts span{display:flex;flex-direction:column;gap:5px}.programme-status{font-size:12px;color:#706b63;margin:0 0 14px}.programme-office{font-size:13px;margin-top:auto;border-top:1px solid #eee6dc;padding:12px 0}.programme-office summary{cursor:pointer;font-weight:600}.programme-office p{line-height:1.55}.programme-office a{color:#0f3b2e;text-decoration:underline;display:inline-flex;align-items:center;gap:5px}.programme-source{font-size:11px;color:#706b63;margin:12px 0 0}.programme-search :is(input,select):focus-visible{outline:2px solid #d86a4a;outline-offset:2px}
+@media(max-width:1050px){.programme-search{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.programme-search{grid-template-columns:1fr;padding:16px}.programme-cover{height:125px}}
+
+/* Property : fiches, favoris et comparateur */
+.pd-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0}.pd-toolbar label{display:flex;align-items:center;gap:10px;font-size:13px}.pd-toolbar select{border:1px solid #e6ddd2;border-radius:10px;background:white;padding:10px;color:#0f3b2e;font:inherit}.pd-tool,.pd-heart{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:#0f3b2e;background:white;border:1px solid #e6ddd2;border-radius:12px;padding:10px 14px;cursor:pointer;font-size:13px!important}.pd-tool[aria-pressed=true]{background:#f5e9dd;border-color:#0f3b2e}.pd-tool:disabled{opacity:.5;cursor:not-allowed}.pd-heart{position:absolute;top:12px;right:12px;border:0;border-radius:50%;padding:10px;color:#0f3b2e}.pd-heart[aria-pressed=true]{color:#b95b40}.pd-open{display:flex;align-items:center;justify-content:center;gap:10px;background:#0f3b2e;color:white;border:0;border-radius:11px;padding:13px;flex:1;cursor:pointer}.pd-compare-button{margin-top:8px;width:100%}.pd-compare{background:white;border:1px solid #e6ddd2;border-radius:20px;padding:22px;margin:20px 0}.pd-compare .pd-toolbar{margin:0}.pd-compare h3{display:flex;align-items:center;gap:8px;margin:0}.pd-compare p{font-size:13px;color:#706b63}.pd-table{overflow-x:auto}.pd-table table{border-collapse:collapse;width:100%;font-size:14px}.pd-table th,.pd-table td{padding:14px;text-align:left;border-bottom:1px solid #eee6dc;min-width:110px}.pd-table thead th{background:#f5e9dd}.pd-table button{background:none;border:0;padding:4px 0;color:#a35b40;text-decoration:underline;cursor:pointer;font-size:12px!important}.pd-layout{display:grid;grid-template-columns: minmax(0,2fr) minmax(0,1fr);align-items:start;gap:24px}.pd-main,.pd-contact{background:white;border:1px solid #e6ddd2;border-radius:22px;overflow:hidden}.pd-cover{height:300px}.pd-cover .programme-art{flex-direction:column;gap:12px}.pd-cover .programme-art span{font-size:13px}.pd-body,.pd-contact{padding:26px}.pd-contact{position:sticky;top:24px;overflow-wrap:anywhere}.pd-contact h2{margin:8px 0 24px}.pd-contact p,.pd-contact small{color:#706b63;font-size:13px;line-height:1.6}.pd-contact .pd-tool{width:100%;margin-top:20px}.pd-map{display:inline-flex;align-items:center;gap:5px;color:#0f3b2e;margin-top:16px;font-size:13px!important}.pd-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}.pd-facts div{display:flex;flex-direction:column;gap:8px;background:#faf7f2;border-radius:12px;padding:18px}.pd-facts small{color:#706b63;font-size:12px}.pd-facts strong{font-size:16px}.pd-checks{padding-left:22px;line-height:1.9;font-size:14px}.pd-detail>.property-back{margin-top:0}@media(max-width:850px){.pd-layout{grid-template-columns:1fr}.pd-contact{position:static}.pd-cover{height:220px}}@media(max-width:480px){.pd-body,.pd-contact,.pd-compare{padding:17px}.pd-facts div{padding:12px}.pd-facts strong{font-size:14px}}
+.property-page .property-hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(15, 59, 46, 0.97) 0%,
+      rgba(15, 59, 46, 0.75) 35%,
+      rgba(15, 59, 46, 0.15) 70%,
+      transparent 100%
+    ),
+    url('/images/property-tanger.jpg');
+
+  background-size: cover;
+  background-position: center 65%;
+  min-height: 340px;
+}
+
+.property-hero-icon {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .property-page .property-hero {
+    min-height: 290px;
+    background-position: 70% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(15, 59, 46, 0.92),
+        rgba(15, 59, 46, 0.30)
+      ),
+      url('/images/property-tanger.jpg');
+  }
+}

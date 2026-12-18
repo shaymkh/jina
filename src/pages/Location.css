@@ -1,0 +1,99 @@
+.drive-page{--drive-green:#0f3b2e;--drive-cream:#f5e9dd;--drive-border:#e7ddd0;max-width:1450px;margin:0 auto;padding:24px 6% 65px;color:var(--drive-green)}
+.drive-page *{box-sizing:border-box}.drive-page button,.drive-page input{font:inherit}.drive-page button{cursor:pointer}.drive-page a{text-decoration:none}.drive-back{display:inline-flex;align-items:center;gap:9px;color:var(--drive-green);background:none;border:0;padding:8px 0;margin-bottom:20px;font-size:14px}.drive-heading{margin:8px 0 28px}.drive-heading p,.drive-kicker{font-size:11px;letter-spacing:2.2px;font-weight:600;color:#a24a32;margin:0 0 12px}.drive-heading h1,.drive-profile h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(34px,4vw,56px);line-height:1.13;font-weight:600;margin:0 0 12px}.drive-heading>span{display:block;color:#6b746c;font-size:16px;line-height:1.5}.drive-query{display:flex;align-items:center;gap:12px;border:1px solid var(--drive-border);border-radius:14px;background:white;padding:13px 17px;max-width:650px;min-height:54px}.drive-query svg{flex-shrink:0;color:var(--drive-green)}.drive-query input{border:0!important;background:transparent!important;outline:none!important;color:var(--drive-green);width:100%;min-width:0;padding:0!important;box-shadow:none!important;font-size:16px}.drive-query:focus-within{outline:2px solid #d86a4a;outline-offset:2px}.drive-count{font-size:13px;color:#6b746c;margin:24px 0 14px}.drive-agencies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.drive-agency-card{background:#fff;border:1px solid var(--drive-border);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}.drive-agency-card:hover{box-shadow:0 12px 30px #0f3b2e0c;transform:translateY(-2px)}.drive-cover{position:relative;display:flex;align-items:center;justify-content:center;min-height:150px;width:100%;border:0;background:#f1e5d7;background-size:cover;background-position:center;color:var(--drive-green)}.drive-logo{width:76px;height:76px;display:grid;place-items:center;flex-shrink:0;background:#fff9f3;color:var(--drive-green);border-radius:16px;overflow:hidden}.drive-logo img{width:100%;height:100%;object-fit:contain;display:block}.drive-cover-arrow{position:absolute;right:13px;top:13px;background:white;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;color:var(--drive-green)}.drive-agency-body{padding:21px;display:flex;flex-direction:column;gap:12px;flex:1}.drive-agency-body h2{font-family:'Playfair Display',Georgia,serif;font-size:26px;margin:0;overflow-wrap:anywhere}.drive-partner{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#0f3b2e}.drive-address,.drive-phone,.drive-fleet-count{display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:1.5;color:#626d65;margin:0}.drive-address svg,.drive-phone svg,.drive-fleet-count svg{flex-shrink:0;margin-top:1px;color:#a24a32}.drive-fleet-count{border-top:1px solid var(--drive-border);padding-top:13px;margin-top:auto}.drive-fleet-count svg{color:var(--drive-green)}.drive-primary,.drive-secondary{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:11px;min-height:44px;padding:11px 15px;font-size:14px;font-weight:500;line-height:1.25}.drive-primary{background:var(--drive-green);color:white;border:1px solid var(--drive-green);width:100%}.drive-primary:hover{background:#1b5441}.drive-secondary{background:white;border:1px solid var(--drive-border);color:var(--drive-green)}.drive-secondary svg{flex-shrink:0}.drive-profile{background:white;border:1px solid var(--drive-border);border-radius:22px;padding:25px;display:flex;flex-direction:column;gap:12px}.drive-profile-main{display:flex;gap:17px;align-items:center;margin-bottom:3px}.drive-profile-main .drive-logo{background:var(--drive-cream)}.drive-profile h1{font-size:clamp(27px,3vw,42px);margin:0 0 7px;overflow-wrap:anywhere}.drive-profile .drive-kicker{margin-bottom:5px}.drive-profile-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:5px}.drive-section-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:32px 0 17px}.drive-section-title h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(23px,3vw,33px);margin:0}.drive-section-title>span{font-size:13px;color:#687168;white-space:nowrap}.drive-pills{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 20px}.drive-pills button{border:1px solid var(--drive-border);border-radius:30px;background:#fff;color:var(--drive-green);padding:9px 14px;font-size:13px;min-height:39px}.drive-pills button.active{background:var(--drive-green);border-color:var(--drive-green);color:white}.drive-cars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.drive-car-card{display:flex;gap:15px;align-items:center;border:1px solid var(--drive-border);background:white;border-radius:17px;padding:15px;min-width:0}.drive-car-photo{width:100px;height:87px;flex-shrink:0;display:grid;place-items:center;background:var(--drive-cream);border-radius:11px;overflow:hidden;color:var(--drive-green)}.drive-car-photo img{width:100%;height:100%;object-fit:cover}.drive-car-info{flex:1;min-width:0}.drive-car-info h3{margin:0 0 6px;font-size:17px;overflow-wrap:anywhere;line-height:1.3}.drive-car-info p{margin:0 0 7px;font-size:12px;line-height:1.5;color:#687168}.drive-car-info strong{font-size:14px;font-weight:600}.drive-whatsapp{width:46px;height:46px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;background:#128c7e;color:#fff;transition:background .2s,transform .2s}.drive-whatsapp:hover{background:#087264;transform:scale(1.05);color:#fff}.drive-no-contact{font-size:11px;max-width:70px;color:#687168}.drive-terms{font-size:12px;margin-top:7px}.drive-terms summary{cursor:pointer}.drive-note,.drive-empty{font-size:13px;color:#687168;line-height:1.6;margin:20px 0}.drive-page :is(a,button):focus-visible{outline:2px solid #d86a4a;outline-offset:3px}
+@media(max-width:1050px){.drive-agencies{grid-template-columns:repeat(2,minmax(0,1fr))}.drive-cars{grid-template-columns:1fr}}
+@media(max-width:600px){.drive-page{padding:18px 4% 45px}.drive-agencies{grid-template-columns:1fr;gap:13px}.drive-agency-body{padding:18px}.drive-cover{min-height:124px}.drive-profile{padding:18px}.drive-profile-main{gap:12px}.drive-profile-main .drive-logo{width:60px;height:60px}.drive-profile-links{gap:7px}.drive-secondary{font-size:12px;padding:10px}.drive-car-card{padding:12px;gap:10px}.drive-car-photo{width:68px;height:73px}.drive-car-info h3{font-size:15px}.drive-whatsapp{width:44px;height:44px}.drive-section-title{flex-wrap:wrap;gap:6px}.drive-heading>span{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.drive-page *{transition:none!important}}
+
+/* Bandeau de présentation JINA Drive */
+.drive-page .drive-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 340px;
+  padding: 38px 6%;
+  margin: 0 0 32px;
+  background-color: #0F3B2E;
+  background-image: linear-gradient(90deg, rgba(15,59,46,.97) 0%, rgba(15,59,46,.75) 35%, rgba(15,59,46,.15) 70%, transparent 100%), url('/images/drive-audi.jpg');
+  background-size: cover;
+  background-position: center 65%;
+  background-repeat: no-repeat;
+  color: #fff;
+  border-radius: 28px;
+}
+.drive-hero-content { min-width: 0; width: 100%; }
+.drive-page .drive-hero .drive-back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #fff;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0 0 24px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.drive-page .drive-hero .drive-back-home:hover { opacity: .8; }
+.drive-back-home svg { flex-shrink: 0; }
+.drive-page .drive-hero p { color: #F0B29C; }
+.drive-page .drive-hero h1 {
+  color: #fff;
+  font-size: clamp(34px, 4.5vw, 64px);
+  overflow-wrap: anywhere;
+}
+.drive-page .drive-hero-content > span {
+  display: block;
+  color: #DCE5DD;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.drive-hero-icon { display: none; }
+.drive-directory-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #0F3B2E;
+  font-size: clamp(25px, 3vw, 36px);
+  margin: 0 0 20px;
+}
+@media (max-width: 600px) {
+  .drive-page .drive-hero {
+    min-height: 290px;
+    padding: 26px 22px;
+    background-position: 70% center;
+    background-image: linear-gradient(90deg, rgba(15,59,46,.92), rgba(15,59,46,.30)), url('/images/drive-audi.jpg');
+    border-radius: 22px;
+    gap: 14px;
+    margin-bottom: 27px;
+  }
+  .drive-page .drive-hero h1 { font-size: clamp(29px, 7vw, 38px); }
+  .drive-page .drive-hero-content > span { font-size: 14px; }
+  .drive-page .drive-hero .drive-back-home { margin-bottom: 24px; }
+}
+
+
+/* Sélection des dates de location */
+.drive-dates {
+  margin-top: 24px;
+  padding: 22px 25px;
+  border: 1px solid var(--drive-border);
+  border-radius: 20px;
+  background: #fff;
+}
+.drive-dates-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.drive-dates-heading svg { color: #a24a32; flex-shrink: 0; }
+.drive-dates-heading h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; font-weight: 600; margin: 0; }
+.drive-dates-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 650px; }
+.drive-dates-fields label { display: flex; flex-direction: column; gap: 7px; min-width: 0; font-size: 13px; font-weight: 500; }
+.drive-dates-fields input { display: block; width: 100%; min-width: 0; min-height: 48px; border: 1px solid var(--drive-border); border-radius: 12px; background: #faf7f2; color: var(--drive-green); padding: 10px 12px; font-size: 16px; appearance: auto; }
+.drive-dates-fields input:focus { outline: 2px solid #d86a4a; outline-offset: 2px; }
+.drive-dates-fields input[aria-invalid="true"] { border-color: #a24a32; }
+.drive-dates p { margin: 12px 0 0; color: #626d65; font-size: 13px; line-height: 1.6; }
+.drive-dates p.drive-dates-error { color: #a24a32; font-weight: 600; }
+.drive-whatsapp-dates { border: 0; padding: 0; }
+@media (max-width: 600px) {
+  .drive-dates { padding: 17px; margin-top: 18px; }
+  .drive-dates-heading h2 { font-size: 21px; }
+  .drive-dates-fields { grid-template-columns: 1fr; gap: 12px; }
+}

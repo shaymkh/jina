@@ -1,0 +1,22 @@
+.change-page{max-width:1500px;margin:auto;padding:20px 6% 70px;color:#0f3b2e}.change-page *{box-sizing:border-box}.change-hero{background:linear-gradient(115deg,#0f3b2e,#39604d);color:white;border-radius:28px;padding:38px 6%;min-height:290px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.change-retour{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:white;cursor:pointer;margin-bottom:24px;padding:0;font:inherit}.change-eyebrow{letter-spacing:.18em;color:#efb29b;font-size:12px;font-weight:600}.change-hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(34px,5vw,68px);font-weight:500;line-height:1.15;margin:12px 0;color:white}.change-hero p:last-child{color:white;line-height:1.5}.change-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}.change-tabs button{border:1px solid #e6d9ca;background:white;color:#0f3b2e;border-radius:16px;padding:18px 12px;display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;cursor:pointer;transition:background .2s,color .2s}.change-tabs button.active{background:#0f3b2e;color:white}.change-official{display:flex;align-items:flex-start;gap:14px;background:#f5e9dd;padding:18px;border-radius:16px;margin-bottom:22px}.change-official>svg{flex-shrink:0}.change-official p{margin:0 0 8px;line-height:1.5}.change-page a{color:inherit;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.change-page a svg{vertical-align:middle}.change-search{display:flex;align-items:center;gap:10px;background:white;border:1px solid #e6d9ca;border-radius:14px;padding:12px}.change-search input{border:0;outline:none;width:100%;font:inherit;background:transparent;color:inherit}.change-search:focus-within{outline:2px solid #0f3b2e}.change-check{display:flex;align-items:center;gap:9px;margin:16px 0}.change-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.change-card,.change-calc{background:white;border:1px solid #e6d9ca;border-radius:20px;padding:22px;min-width:0}.change-card h2,.change-calc h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:25px;margin:12px 0}.change-card p{line-height:1.5;overflow-wrap:anywhere}.change-icon{background:#f5e9dd;padding:12px;border-radius:12px;display:inline-flex}.change-status{font-size:13px;font-weight:600;color:#685d4b}.change-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}.change-calc label{display:flex;flex-direction:column;gap:8px;min-width:0}.change-calc input,.change-calc select{width:100%;border:1px solid #d7cebf;border-radius:10px;padding:11px;font:inherit;color:#0f3b2e;background:white}.change-calc>a{display:inline-block;margin:18px 0}.change-result{background:#0f3b2e;color:white;padding:22px;border-radius:16px;display:flex;flex-direction:column;gap:8px}.change-result strong{font-size:clamp(26px,4vw,40px);overflow-wrap:anywhere}.change-result p{margin:0;color:white}.change-page button:focus-visible,.change-page a:focus-visible{outline:2px solid #d86a4a;outline-offset:3px}@media(max-width:600px){.change-page{padding:16px 5% 50px}.change-hero{padding:28px 22px;min-height:260px}.change-grid{grid-template-columns:1fr}.change-tabs button{font-size:14px;padding:14px 8px}.change-card,.change-calc{padding:17px}}@media(prefers-reduced-motion:reduce){.change-tabs button{transition:none}}
+
+/* Bannière photographique JINA Change */
+.change-page .change-hero {
+  background-image: linear-gradient(90deg, rgba(15, 59, 46, .97) 0%, rgba(15, 59, 46, .75) 35%, rgba(15, 59, 46, .15) 70%, transparent 100%), url('/images/change-tanger.jpg');
+  background-size: cover;
+  background-position: center 54%;
+  background-repeat: no-repeat;
+  min-height: 340px;
+  color: white;
+}
+.change-hero h1 { color: white; }
+.change-hero p:last-child { color: white; }
+.change-hero .change-eyebrow { color: #efb29b; }
+.change-hero .change-retour { color: white; }
+@media (max-width: 600px) {
+  .change-page .change-hero {
+    min-height: 290px;
+    background-position: 70% center;
+    background-image: linear-gradient(90deg, rgba(15, 59, 46, .95), rgba(15, 59, 46, .35)), url('/images/change-tanger.jpg');
+  }
+}
